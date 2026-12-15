@@ -1,4 +1,4 @@
-/* Ahmed Sadek — personal site
+/* Ahmed Sadek · personal site
    The mark: 93 modules that assemble on load, then lean toward the cursor. */
 (function () {
   'use strict';
@@ -180,7 +180,7 @@
     '2': {
       title: 'Sports poster design',
       link: 'https://www.behance.net/gallery/251743035/Sports-Poster-Design-FIFA-World-Cup-2026',
-      imgs: [['assets/work/02-sports-poster-design.jpg', 900, 1125, 'Sports poster: a seated footballer in a red shirt beside a lion, with the headline The Cheetah, Under Control.']]
+      imgs: [['assets/work/02-sports-poster-design.jpg', 900, 1125, 'Sports poster: Mohamed Salah in an Egypt shirt seated on an ornate chair beside a cheetah, with the headline The Cheetah. Under Control. and Seattle, 27 June 2026, World Cup 2026 Group G.']]
     },
     '3': {
       title: 'Fodcu',
@@ -190,22 +190,22 @@
     '4': {
       title: 'Valentino',
       link: 'https://www.behance.net/gallery/234831359/Valentino-Born-in-Roma',
-      imgs: [['assets/work/04-valentino.jpg', 900, 1125, 'Valentino Born in Roma bottle resting on a pink lotus flower against a dark background.']]
+      imgs: [['assets/work/04-valentino.jpg', 900, 1125, 'Valentino visual: a gold Valentino bottle on a red velvet cushion in front of a lit stone wall, with an Arabic headline across the top.']]
     },
     '5': {
       title: 'Verse visual',
       link: 'https://www.behance.net/gallery/232165049/Verse-visual',
-      imgs: [['assets/work/05-verse-visual.jpg', 900, 1125, 'Verse visual: a figure silhouetted in flight inside a column of light through dark clouds.']]
+      imgs: [['assets/work/05-verse-visual.jpg', 900, 1125, 'Verse visual: two dark figures, one standing and one falling, inside a column of light through heavy clouds.']]
     },
     '6': {
       title: 'Concept visual',
       link: 'https://www.behance.net/gallery/233443355/Concept-Visual',
-      imgs: [['assets/work/06-concept-visual.jpg', 900, 1125, 'Concept visual: a white and red sneaker balanced on a crushed can against a bright sky.']]
+      imgs: [['assets/work/06-concept-visual.jpg', 900, 1125, 'Concept visual: a white and red Nike sneaker balanced on the tail of a skateboard against a bright blue sky with the words Just Do It.']]
     },
     '7': {
       title: 'Dental services',
       link: 'https://www.behance.net/gallery/231275911/Dental-Services-Social-Media-Designs',
-      imgs: [['assets/work/07-dental-services.jpg', 900, 1125, 'Dental services design: a smiling tooth character with sunglasses next to an Arabic headline about your dentist being your friend.']]
+      imgs: [['assets/work/07-dental-services.jpg', 900, 1125, 'Dental services post: a smiling tooth character lifting a barbell on a blue background, with an Arabic headline above and a line of Arabic copy below.']]
     },
     '8': {
       title: 'Green Office',
@@ -292,22 +292,22 @@
   "about.eyebrow": "<span class=\"pip\" aria-hidden=\"true\"></span>حلوان، القاهرة، مصر",
  "about.line": "طالب في سنة تانية طب أسنان في جامعة القاهرة. بصمّم براندات، وبعمل المنتجات اللي بصمّمها.",
  "about.alt": "احمد صادق بدوي في الشارع ليلًا",
- "hero.lede": "بصمّم البراند وبعمل المنتجات اللي بصمّمها، وطلاب طب الأسنان بيستخدموها",
+ "hero.lede": "بيدرس طب أسنان، بيصمم براندات، <br>وبيبني أبليكيشنز",
  "about.name": "احمد صادق بدوي",
  "card.1.line": "فكرة وإدارة فنية وتصميم بوسترات / فوتوشوب ومعالجة صور / خمس بوسترات مفهومية عن القدرة والسلطة والفساد والإرث وأسطورة الكورة.",
  "card.2.line": "فكرة وإدارة فنية وتصميم بوستر / بوستر ماتش غير رسمي بين مصر وإيران، وصلاح رمز للتحكّم، ومبني على فكرة ترويض الفهد.",
  "card.3.line": "إدارة فنية وإدارة ميديا كمؤسس Brliin Studio / استراتيجية ميديا الاتحاد 2025-2026 ومخرجاتها على السوشيال.",
  "card.4.line": "تصميم جرافيك جوه فريق Bold Frames / مشروع غير رسمي لعطر Valentino، ڤيجوال منتج ثلاثي الأبعاد وتصميم السوشيال.",
- "card.5.line": "فكرة وتصميم سوشيال ميديا / ڤيجوال مفهومي اتعمل كبوست إنستجرام.",
- "card.6.line": "تصميم بصري وبوستر / عمل بوستر عن الحب والفقدان.",
+ "card.5.line": "تصميم بصري وبوستر / عمل بوستر عن الحب والفقدان.",
+ "card.6.line": "فكرة وتصميم سوشيال ميديا / ڤيجوال مفهومي اتعمل كبوست إنستجرام.",
  "card.7.line": "تصميم بوستات سوشيال ميديا / شغل سوشيال ميديا لعيادة أسنان.",
  "hero.now": "دلوقتي: <a href=\"#products\">Senny</a>، مخطّط مذاكرة بيستخدمه أكتر من 150 طالب في طب الأسنان.",
  "legend.design": "تصميم",
  "legend.product": "منتج",
  "legend.leadership": "قيادة",
- "hero.scroll": "مرّر",
+ "hero.scroll": "انزل",
  "work.h2": "الشغل البصري",
- "work.lede": "سبع شغلانات من آخر كام سنة: أنظمة سوشيال ميديا، وبوسترات، وحملات. عادةً بمسك الشغلة من أولها لآخرها: الفكرة، والخط، والشبكة، والملف اللي بيتنشر.",
+ "work.lede": "سبع شغلانات من آخر كام سنة. عادةً بمسك الشغلة من أولها لآخرها: الفكرة، والخط، والشبكة، والملف اللي بيتنشر.",
  "prod.h2": "المنتجات الرقمية",
  "prod.lede": "تطبيقين، الاتنين شغالين دلوقتي، وبيستخدموهم دفعتي وطلبة ما شفتهاش.",
  "live.1": "شغال دلوقتي",
@@ -327,9 +327,9 @@
  "chip.5": "لوح وخرائط ذهنية",
  "chip.6": "قاموس طبي",
  "senny.cta": "افتح Senny <span aria-hidden=\"true\">↗</span>",
- "qbank.live": "يعمل الآن",
+ "qbank.live": "شغّال",
  "qbank.sub": "بنك أسئلة للسنة التانية.",
- "qbank.p": "3,000 سؤال اختيار من متعدد في ست مواد، مع امتحان تجريبي بمؤقّت، ومراجعة متباعدة، وشرح واضح بعد كل إجابة، وكمان الغلطة الشايعة.",
+ "qbank.p": "3,000 سؤال اختيار من متعدد في ست مواد. وفيه امتحان تجريبي بمؤقّت، ومراجعة متباعدة، وشرح واضح بعد كل إجابة، وكمان الغلطة الشايعة.",
  "qbank.small": "بيشتغل على نفس حسابات Senny، فالنقط والتقدّم بيمشوا معاك.",
  "qbank.cta": "افتح بنك الأسئلة <span aria-hidden=\"true\">↗</span>",
  "qbank.f1b": "3,000",
@@ -340,7 +340,7 @@
  "qbank.f3s": "دلوقتي بس",
  "lead.h2": "القيادة والمبادرات",
  "lead.lede": "شغل مش موجود على Behance.",
- "lead1.h": "رئيس الإعلام المشارك، اتحاد طلاب طب الأسنان",
+ "lead1.h": "شريك في مسك الإعلام، اتحاد طلاب طب الأسنان",
  "lead1.p": "بمسك الجانب الإعلامي في اتحاد كلية طب الأسنان: خطة الموسم، والبوستات، وهويات المؤتمرات، والفريق اللي بينفّذها.",
  "lead2.h": "ممثّل دفعة السنة الثانية، القصر العيني",
  "lead2.p": "بمثّل دفعتي: جداول الامتحانات، وتحديثات المحاضرات، وجروب ما بينامش.",
@@ -350,19 +350,19 @@
  "also2.b": "يوم الترحيب",
  "also2.s": "ساعدت في تنظيم الترحيب بالدفعة الجديدة.",
  "also3.b": "المؤتمرات",
- "also3.s": "منظّم في KMC Horizon وبرا الضرس.",
- "closing": "عمري 20 سنة، وأدرس طب الأسنان في القاهرة. لست مبرمجًا، لكني أبني أنظمة على أي حال. أعطني فكرة غير مرتّبة وأعود إليك بشيء يفتحه الناس فعلًا. أفضّل أن أُكمل شيئًا حقيقيًا واحدًا على أن أبدأ خمسة أشياء مبهرة، وأهتم بالذين أبني معهم أكثر من الشيء نفسه.",
+ "also3.s": "منظّم في KMC Horizon و Bara El Dars.",
+ "closing": "عمري 20 سنة وبدرس طب أسنان في القاهرة. أنا مش مبرمج. وببني أنظمة برضه. ابعتلي فكرة ملخبطة وأنا هرجعلك بحاجة الناس بتفتحها فعلًا. شغلة واحدة خلّصتها أحسن من خمسة بدأتهم. وأهتم بالناس اللي ببني معاهم أكتر من الشغلة نفسها.",
  "contact.h2": "قول <em>أهلاً</em>",
  "contact.lede": "الإيميل أسرع طريقة توصلني. بقرأ كل حاجة.",
  "footer.1": "© 2026 Ahmed Sadek Badawy · القاهرة، مصر",
  "footer.2": "صفحة واحدة. بلا خطوات بناء.",
  "alt.01": "بوستر كأس العالم 2026: الكأس على طاولة مظلمة مضاءة من الخلف، وعليها عبارة The Game Is Rigged.",
- "alt.02": "بوستر رياضي: لاعب كرة جالس بقميص أحمر بجانب أسد، وعنوان The Cheetah, Under Control.",
+ "alt.02": "بوستر رياضي: محمد صلاح بقميص مصر قاعد على كرسي فخم وجنبه فهد، والعنوان The Cheetah. Under Control. وتحته سياتل ٢٧ يونيو ٢٠٢٦ وكأس العالم ٢٠٢٦ المجموعة G.",
  "alt.03": "نماذج بوستات اتحاد طلاب طب الأسنان بهوية فيروزية، بينها بوستر غرفة الهروب.",
- "alt.04": "زجاجة Valentino Born in Roma على زهرة لوتس وردية في خلفية داكنة.",
- "alt.05": "عمل Verse: شخصية ظلّية داخل عمود ضوء بين سحب داكنة.",
- "alt.06": "عمل Concept: حذاء أبيض وأحمر متوازن على علبة معدنية في سماء صافية.",
- "alt.07": "تصميم خدمات الأسنان: ضرس مبتسم بنظارة شمس بجانب عنوان عربي.",
+ "alt.04": "عمل Valentino: زجاجة ذهبية على وسادة مخمل حمراء أمام حيطة حجرية مضاءة، وعنوان عربي أعلى الصورة.",
+ "alt.05": "عمل Verse: شخصيتان داكنتان، واحدة واقفة وواحدة ساقطة، داخل عمود ضوء بين سحب كثيفة.",
+ "alt.06": "عمل Concept: حذاء Nike أبيض وأحمر متوازن على مؤخرة سكيت بورد في سماء زرقاء صافية وعليها Just Do It.",
+ "alt.07": "بوست خدمات الأسنان: ضرس مبتسم بيرفع بار حديد على خلفية زرقاء، وعنوان عربي فوق وسطر نص عربي تحت.",
  "alt.08": "هوية المكتب الأخضر: شعار الورقة والحرف G مع شعار الكلية، واسم GREEN OFFICE، وسطر الكلية بالعربية.",
  "alt.phone": "شاشة الترحيب في Senny على الهاتف",
  "dlg.close": "إغلاق",
@@ -372,8 +372,8 @@
   var EN_TITLE = document.title;
   var md = document.querySelector('meta[name="description"]');
   var EN_DESC = md ? md.getAttribute('content') : '';
-  var AR_TITLE = 'Ahmed Sadek Badawy — أعمال بصرية ومنتجات رقمية';
-  var AR_DESC = 'احمد صادق بدوي، طالب في السنة الثانية بكلية طب الأسنان، جامعة القاهرة. تصميم هويات وبوسترات وحملات، ومنتجات أبنيها: Senny وsenny.qbank.';
+  var AR_TITLE = 'Ahmed Sadek Badawy · أعمال بصرية ومنتجات رقمية';
+  var AR_DESC = 'احمد صادق بدوي، طالب في سنة تانية طب أسنان في جامعة القاهرة. بصمّم براندات وبوسترات وحملات، وببني منتجات: Senny وsenny.qbank.';
   var lang = 'en';
 
   var i18nEls = document.querySelectorAll('[data-i18n]');
@@ -444,9 +444,10 @@
   var M = window.MARK;
   if (!host || !M || !M.modules) return;
 
-  var LINES = { email: { en:'email me, I reply fast', ar:'كلمني بسرعه' } };
+  var LINES = { email: { en:'email me, I reply fast', ar:'كلمني بسرعة' } };
+  function isAR(){ return (document.documentElement.lang||'en')==='ar'; }
   var SEQUENCE = [
-    {type:'word',  text:'AHMED SADEK'},
+    {type:'word',  nameBeat:true, text:'AHMED SADEK'},
     {type:'combo', text:'hi', glyph:'wave', wave:true},
     {type:'combo', text:'want to Collab?', glyph:'winkOpen', altGlyph:'wink'}
   ];
@@ -521,7 +522,7 @@
     fluid.width = Math.round(FW*FDPR); fluid.height = Math.round(FH*FDPR);
     fluid.style.width = FW+'px'; fluid.style.height = FH+'px';
     fctx.setTransform(FDPR,0,0,FDPR,0,0);
-    fInit(); fGrid(); anchor.ready=false; ring=null;
+    fInit(); fGrid(); ring=null;
     drawPet();
   }
   function collect(g,w,h,step){
@@ -530,9 +531,11 @@
     return out;
   }
   function fitFont(g,text,maxW,startPx){
+    var ar=/[\u0600-\u06FF]/.test(text);
+    var stack=ar ? "'Cairo','Tahoma','Arial','Noto Naskh Arabic',system-ui,sans-serif" : "Manrope, system-ui, sans-serif";
     var fs=startPx;
-    for (var i=0;i<90;i++){ g.font='700 '+fs+'px Manrope, system-ui, sans-serif'; if (g.measureText(text).width<=maxW) break; fs=Math.floor(fs*0.95); }
-    g.font='700 '+fs+'px Manrope, system-ui, sans-serif';
+    for (var i=0;i<90;i++){ g.font='700 '+fs+'px '+stack; if (g.measureText(text).width<=maxW) break; fs=Math.floor(fs*0.95); }
+    g.font='700 '+fs+'px '+stack;
     return fs;
   }
   function rr(g,x,y,w,h,r){ if (g.roundRect){ g.beginPath(); g.roundRect(x,y,w,h,r); g.fill(); } else g.fillRect(x,y,w,h); }
@@ -573,6 +576,15 @@
         var vx3=50+Math.cos(a3)*rr3, vy3=50+Math.sin(a3)*rr3;
         if (k3===0) g.moveTo(vx3,vy3); else g.lineTo(vx3,vy3); }
       g.closePath(); g.fill();
+    } else if (id==='face'){
+      g.lineWidth=7; g.beginPath(); g.arc(50,50,44,0,6.2832); g.stroke();
+      g.beginPath(); g.arc(35,42,6.4,0,6.2832); g.fill();
+      g.beginPath(); g.arc(65,42,6.4,0,6.2832); g.fill();
+      g.lineWidth=7; g.beginPath(); g.arc(50,48,24,0.16*Math.PI,0.84*Math.PI); g.stroke();
+    } else if (id==='heart'){
+      g.beginPath();
+      g.moveTo(50,86); g.bezierCurveTo(6,56,10,24,32,20); g.bezierCurveTo(44,18,50,28,50,34);
+      g.bezierCurveTo(50,28,56,18,68,20); g.bezierCurveTo(90,24,94,56,50,86); g.closePath(); g.fill();
     } else if (id==='arrow'){
       g.lineCap='round'; g.lineJoin='miter';
       g.lineWidth=7;                      /* thin shaft: the mask is sampled uniformly, so a thin shaft carries far fewer dots */
@@ -598,7 +610,7 @@
     var fs2=fitFont(g,spec.text,CW*0.62,260);
     var tw=g.measureText(spec.text).width;
     var gh=Math.min(CH*0.66, fs2*1.75);
-    var gap=gh*0.26, total=tw+gap+gh, x0=(CW-total)/2;
+    var gap=gh*0.42, total=tw+gap+gh, x0=(CW-total)/2;
     g.textAlign='left'; g.textBaseline='middle'; g.fillStyle='#fff';
     g.fillText(spec.text,x0,CH/2);
     drawGlyph(g, alt?(spec.altGlyph||spec.glyph):spec.glyph, gh, x0+tw+gap+gh/2, CH/2);
@@ -610,6 +622,12 @@
     var g=c.getContext('2d');
     var info=drawSpec(g,spec,alt);
     var pts=collect(g,CW,CH,5);
+    if (info.box){
+      var b0=info.box, extra=collect(g,CW,CH,3), add=[];
+      for (var e2=0;e2<extra.length;e2++){ var q2=extra[e2], ax=q2[0]+CW/2, ay=q2[1]+CH/2;
+        if (ax>=b0[0]-6&&ax<=b0[0]+b0[2]+6&&ay>=b0[1]-6&&ay<=b0[1]+b0[3]+6) add.push(q2); }
+      if (add.length) pts=pts.concat(add);
+    }
     if (!pts.length) pts=[[0,0]];
     var parts=pts.map(function(q){
       if (!info.box) return 0;
@@ -618,10 +636,15 @@
     });
     return {pts:pts,parts:parts,box:info.box};
   }
+  function beatSpec(idx){
+    var sp=SEQUENCE[idx];
+    if (sp.nameBeat) return {type:'word', text: isAR() ? 'احمد صادق' : 'AHMED SADEK'};
+    return sp;
+  }
   function sampleBeat(idx){
-    var key='s:'+idx;
+    var key='s:'+idx+(isAR()?'-ar':'-en');
     if (maps[key]) return maps[key];
-    var spec=SEQUENCE[idx];
+    var spec=beatSpec(idx);
     var A=rawSample(spec,false);
     var B=spec.altGlyph?rawSample(spec,true):null;
     var all=A.pts.concat(B?B.pts:[]);
@@ -642,7 +665,7 @@
     return rec;
   }
   function buildBeat(kind){
-    var key='m:'+kind;
+    var key='m:'+kind+(isAR()?'-ar':'-en');
     if (maps[key]) return maps[key];
     var rec=sampleBeat(+kind.slice(1));
     var pi=P.map(function(_,i){return i;}).sort(function(a,b){ return ang(P[a].lx,P[a].ly,cx0,cy0)-ang(P[b].lx,P[b].ly,cx0,cy0); });
@@ -665,10 +688,12 @@
     maps[key]=out;
     return out;
   }
+  var langBtn2=document.getElementById('lang');
+  if (langBtn2) langBtn2.addEventListener('click', function(){ for (var mk in maps) delete maps[mk]; });
   var BEATS=['L'].concat(SEQUENCE.map(function(_,i){return 'S'+i;})).concat(['L']);
   var KF=[];
   (function(){
-    var HOLD=0.105, MORPH=0.088, p=0;
+    var HOLD=0.125, MORPH=0.115, p=0;
     for (var i=0;i<BEATS.length;i++){
       KF.push({p:p,k:BEATS[i]}); p+=HOLD;
       KF.push({p:p,k:BEATS[i]}); p+=MORPH;
@@ -690,47 +715,79 @@
   function easeInOut(t){ return t<0.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2; }
   function easeOut(t){ return 1-Math.pow(1-t,3); }
 
-  /* ---------- companion: one field of dots that keeps travelling ---------- */
+  /* ---------- companion: dots that build words, react to a touch, and ring the email ---------- */
   var fluid=document.createElement('canvas');
   fluid.className='fluid-layer'; fluid.setAttribute('aria-hidden','true');
   document.body.appendChild(fluid);
   var fctx=fluid.getContext('2d');
   var FW=0,FH=0,FDPR=1,fluidAlpha=0,lastFPaint=0;
-  var fDots=[], gCell=52, gCols=0, gRows=0, grid=null, lastGridY=-1e9, lastGridTs=-1e9;
-  var anchor={x:0,y:0,tx:0,ty:0,ready:false};
+  var fDots=[], gCell=52, gCols=0, gRows=0, grid=null, lastGridY=-1e9, lastGridTs=-1e9, gridDirty=true;
   var mouse={x:-9999,y:-9999,on:false};
   var ring=null, ringOn=false, fluidArrowSettled=false, bgGlow=null;
-  addEventListener('pointermove', function(e){ mouse.x=e.clientX; mouse.y=e.clientY; mouse.on=true;
+  var WORD_BANK=['أهلاً','يلا','تمام','شكراً','قولّي','بحبها','Senny','Brliin','hi','hello','design','say hi'];
+  var HIT_WORD='متلمسنيش';
+  var SLOT_START = [5000];
+  var NEXT_WORD_GAP = 300000;
+  var slots=[], slotSeq=0, nextReplaceAt=0;
+  for (var si=0;si<1;si++) slots.push({on:false,word:'',pts:null,ext:null,cx:0,cy:0,tx:0,ty:0,state:'form',t0:0,pending:'',vis:0,retryAt:0});
+
+  addEventListener('pointermove', function(e){
+    mouse.x=e.clientX; mouse.y=e.clientY; mouse.on=true;
     if (!bgGlow){ bgGlow=document.querySelector('.bg .glow'); }
     if (bgGlow){ bgGlow.style.setProperty('--mx', e.clientX+'px'); bgGlow.style.setProperty('--my', e.clientY+'px'); }
   }, {passive:true});
   addEventListener('pointerleave', function(){ mouse.on=false; }, {passive:true});
+  addEventListener('scroll', function(){ gridDirty=true; }, {passive:true});
+  addEventListener('pointerdown', function(e){
+    for (var i=0;i<slots.length;i++){
+      var s=slots[i];
+      if (!s.on || !s.ext) continue;
+      if (Math.abs(e.clientX-s.cx)<s.ext.w/2+26 && Math.abs(e.clientY-s.cy)<s.ext.h/2+26){
+        s.state='shatter'; s.t0=performance.now(); s.pending=HIT_WORD;
+        return;
+      }
+    }
+  }, {passive:true});
 
-  function fCount(){ return innerWidth<700 ? 420 : (innerWidth<1100 ? 600 : 760); }
+  function fCount(){ return innerWidth<700 ? 640 : (innerWidth<1100 ? 900 : 1120); }
   function fInit(){
     var n=fCount(); fDots=[];
     for (var i=0;i<n;i++){
       var mo=MODULES[Math.floor(i*MODULES.length/n)];
       fDots.push({k:mo[2], ac:(((i*37)%100)<12), seed:((i*97)%360)*Math.PI/180,
         sp:0.30+((i*53)%100)/100*0.80, rad:0.50+((i*29)%100)/100*0.80,
-        x:FW*0.5, y:FH*0.5});
+        x:FW*0.5, y:FH*0.5, grp:0});
     }
   }
-  var FSPEC={arrow:{type:'glyph',id:'arrow'}};
-  function fluidTargets(key,size,count){
-    var ck='f:'+key+':'+Math.round(size)+':'+count;
-    if (maps[ck]) return maps[ck];
-    var rec=rawSample(FSPEC[key],false), pts=rec.pts;
+  var FSPEC={face:{type:'glyph',id:'face'},wink:{type:'glyph',id:'wink'},heart:{type:'glyph',id:'heart'}};
+  function packPts(pts,size,count,mode,maxW){
     var mnx=1e9,mxx=-1e9,mny=1e9,mxy=-1e9;
     for (var i=0;i<pts.length;i++){ var q=pts[i];
       if(q[0]<mnx)mnx=q[0]; if(q[0]>mxx)mxx=q[0]; if(q[1]<mny)mny=q[1]; if(q[1]>mxy)mxy=q[1]; }
     var bw=Math.max(1,mxx-mnx), bh=Math.max(1,mxy-mny);
-    var sc=Math.min(size/bw,size/bh), mcx=(mnx+mxx)/2, mcy=(mny+mxy)/2;
+    var sc=(mode==='x') ? Math.min(size/bh, (maxW||9999)/bw) : Math.min(size/bw, size/bh);
+    var mcx=(mnx+mxx)/2, mcy=(mny+mxy)/2;
     var norm=pts.map(function(q){ return [(q[0]-mcx)*sc,(q[1]-mcy)*sc]; });
-    var ord=norm.map(function(_,i){return i;}).sort(function(a,b){ return ang(norm[a][0],norm[a][1],0,0)-ang(norm[b][0],norm[b][1],0,0); });
+    var ord=norm.map(function(_,i){return i;});
+    if (mode==='x'){ ord.sort(function(a,b){ return (norm[a][0]-norm[b][0]) || (norm[a][1]-norm[b][1]); }); }
+    else { ord.sort(function(a,b){ return ang(norm[a][0],norm[a][1],0,0)-ang(norm[b][0],norm[b][1],0,0); }); }
     var out=new Array(count), n=ord.length;
     for (var j=0;j<count;j++) out[j]=norm[ord[Math.min(n-1,Math.floor(j*n/count))]];
-    maps[ck]=out; return out;
+    return {pts:out, w:bw*sc, h:bh*sc};
+  }
+  function wordTargets(text,capH,count,maxW){
+    var ck='w:'+text+':'+Math.round(capH)+':'+count+':'+Math.round(maxW);
+    if (maps[ck]) return maps[ck];
+    var rec=rawSample({type:'word',text:text},false);
+    var packed=packPts(rec.pts,capH,count,'x',maxW);
+    maps[ck]=packed; return packed;
+  }
+  function glyphTargets(id,size,count){
+    var ck='g:'+id+':'+Math.round(size)+':'+count;
+    if (maps[ck]) return maps[ck];
+    var rec=rawSample(FSPEC[id]||FSPEC.face,false);
+    var packed=packPts(rec.pts,size,count);
+    maps[ck]=packed; return packed;
   }
   function fGrid(){
     gCols=Math.ceil(innerWidth/gCell)+1; gRows=Math.ceil(innerHeight/gCell)+1;
@@ -752,7 +809,7 @@
         for (var rr=r0;rr<=r1;rr++){ var row=rr*gCols; for (var cc=c0;cc<=c1;cc++) grid[row+cc]=1; }
       }
     }
-    lastGridY=window.pageYOffset||0; lastGridTs=performance.now();
+    lastGridY=window.pageYOffset||0; lastGridTs=performance.now(); gridDirty=false;
   }
   function blockedAt(x,y){
     if (!grid) return false;
@@ -760,18 +817,35 @@
     if (c<0||r<0||c>=gCols||r>=gRows) return true;
     return !!grid[r*gCols+c];
   }
-  function fAnchorTarget(){
-    for (var i=0;i<14;i++){
-      var x=70+Math.random()*Math.max(40,innerWidth-140), y=100+Math.random()*Math.max(40,innerHeight-220);
-      var rr=Math.min(innerWidth,innerHeight)*(innerWidth<700?0.20:0.16), ok=true;
-      for (var q2=0;q2<8;q2++){
-        var a2=q2*Math.PI/4;
-        if (blockedAt(x+Math.cos(a2)*rr, y+Math.sin(a2)*rr)){ ok=false; break; }
-      }
-      if (ok && !blockedAt(x,y)){
-        anchor.tx=x; anchor.ty=y; return; }
+  function boxFree(x,y,w,h){
+    if (!grid) return true;
+    var c0=((x-w/2)/gCell)|0, c1=((x+w/2)/gCell)|0, r0=((y-h/2)/gCell)|0, r1=((y+h/2)/gCell)|0;
+    for (var r=r0;r<=r1;r++) for (var c=c0;c<=c1;c++){
+      if (c<0||r<0||c>=gCols||r>=gRows) return false;
+      if (grid[r*gCols+c]) return false;
     }
-    anchor.tx=innerWidth*0.5; anchor.ty=innerHeight*0.55;
+    return true;
+  }
+  function fSpot(w,h,self){
+    if (!grid) return {x:innerWidth*0.5,y:innerHeight*0.55,ok:false};
+    var cands=[];
+    for (var r=0;r<gRows;r++){ var row=r*gCols;
+      for (var c=0;c<gCols;c++){ if (!grid[row+c]) cands.push(row+c); } }
+    for (var i=cands.length-1;i>0;i--){ var jj=(Math.random()*(i+1))|0; var tq=cands[i]; cands[i]=cands[jj]; cands[jj]=tq; }
+    for (var k=0;k<cands.length;k++){
+      var idx=cands[k], cc=idx%gCols, rr=(idx-cc)/gCols;
+      var x=cc*gCell+gCell/2, y=rr*gCell+gCell/2;
+      if (x-w/2<10||x+w/2>innerWidth-10||y-h/2<10||y+h/2>innerHeight-10) continue;
+      if (!boxFree(x,y,w+30,h+28)) continue;
+      var clash=false;
+      for (var q3=0;q3<slots.length;q3++){
+        var o3=slots[q3];
+        if (o3===self||!o3.on||!o3.ext) continue;
+        if (Math.abs(x-o3.cx) < (w/2+o3.ext.w/2+40) && Math.abs(y-o3.cy) < (h/2+o3.ext.h/2+34)){ clash=true; break; }
+      }
+      if (!clash) return {x:x,y:y,ok:true};
+    }
+    return {x:innerWidth*0.5,y:innerHeight*0.55,ok:false};
   }
   function fRingSetup(){
     var mail=document.querySelector('#contact .mail'); if (!mail) return null;
@@ -779,72 +853,122 @@
     var r=Math.max(110, Math.min(m.width*0.62, Math.min(innerWidth,innerHeight)*0.44));
     return {cx:m.left+m.width/2, cy:m.top+m.height/2, r:r};
   }
+  function startWord(k,now){
+    var s=slots[k], word=s.pending||WORD_BANK[(slotSeq*7+k*3)%WORD_BANK.length];
+    slotSeq++;
+    var capH = innerWidth<700 ? 92 : 148;
+    if (word.length>7) capH=Math.round(capH*0.74);
+    var maxW = innerWidth*(innerWidth<700?0.66:0.52);
+    var count = 0;
+    for (var i=0;i<fDots.length;i++) if (fDots[i].grp===k) count++;
+    if (!count) count=1;
+    var t=wordTargets(word,capH,count,maxW);
+    s.word=word; s.pts=t.pts; s.ext={w:t.w+12,h:t.h+12};
+    var spot=fSpot(Math.max(120,t.w), Math.max(64,t.h),s);
+    s.cx=spot.x; s.cy=spot.y; s.tx=spot.x; s.ty=spot.y;
+    s.state='form'; s.t0=now;
+    s.on = !!spot.ok;
+    if (spot.ok){ s.pending=''; s.fails=0; }
+    else if (!s.pending){ s.fails=(s.fails||0)+1; if (s.fails>2){ s.fails=0; } }
+  }
   function drawFluid(now,dt){
     if (!fctx||!fDots.length||document.hidden) return;
-    var ringNow=false;
-    var mm=document.querySelector('#contact .mail');
-    if (mm){ var mrect=mm.getBoundingClientRect(); ringNow=(mrect.top<innerHeight*0.78 && mrect.bottom>innerHeight*0.22); }
-    var on = seqDone && (ringNow || (window.pageYOffset||0) > innerHeight*0.35);
+    var mm=document.querySelector('#contact .mail'), inContact=false;
+    if (mm){ var mrect=mm.getBoundingClientRect(); inContact=(mrect.top<innerHeight*0.78 && mrect.bottom>innerHeight*0.22); }
+    var on = seqDone && (inContact || (window.pageYOffset||0) > innerHeight*0.35);
     fluidAlpha += ((on?1:0)-fluidAlpha)*Math.min(1,dt*3.2);
     if (fluidAlpha<0.02){ if (fluid.style.opacity!=='0'){ fluid.style.opacity='0'; fctx.clearRect(0,0,FW,FH); } return; }
     fluid.style.opacity=String(fluidAlpha.toFixed(2));
     if (innerWidth<700 && now-lastFPaint<32) return;
     lastFPaint=now;
-    var probe = window.__FLUID_PROBE ? performance.now() : 0;
     var idle=now-lastScroll, y=window.pageYOffset||0;
-    if (Math.abs(y-lastGridY)>240 && now-lastGridTs>350) fGrid();
-    var mail=document.querySelector('#contact .mail'), inContact=false;
-    if (mail){ var mr=mail.getBoundingClientRect(); inContact=(mr.top<innerHeight*0.78 && mr.bottom>innerHeight*0.22); }
+    if ((gridDirty || Math.abs(y-lastGridY)>60) && now-lastGridTs>120) fGrid();
     ring = inContact ? fRingSetup() : null;
     var near=false;
     if (ring && mouse.on){
-      var nx=Math.max(Math.abs(mouse.x-ring.cx)-ring.rx,0), ny=Math.max(Math.abs(mouse.y-ring.cy)-ring.ry,0);
-      near = (nx*nx+ny*ny) < 8100;      /* cursor near the ring: dots scatter instead of forming it */
+      var nx=Math.abs(mouse.x-ring.cx)-ring.r, ny=Math.abs(mouse.y-ring.cy)-ring.r;
+      near = (nx*nx+ny*ny) < 6400;
     }
     var ringMode = !!(ring && idle>380);
-    var settle = ringMode;
     var step=Math.min(2.2,Math.max(0.25,dt*60)), t=now/1000;
-    if (!anchor.ready){ anchor.x=innerWidth*0.5; anchor.y=innerHeight*0.55; anchor.tx=anchor.x; anchor.ty=anchor.y; anchor.ready=true; fAnchorTarget(); }
-    var dx=anchor.tx-anchor.x, dy=anchor.ty-anchor.y, dl=Math.sqrt(dx*dx+dy*dy)||1;
-    var v=Math.min(dl,(innerWidth<700?26:34)*dt);
-    anchor.x+=dx/dl*v; anchor.y+=dy/dl*v;
-    if (dl<26) fAnchorTarget();
-    var wr=Math.min(innerWidth,innerHeight)*(innerWidth<700?0.20:0.16);
-    var cx=anchor.x, cy=anchor.y, base=innerWidth<700?1.15:1.6;
-    fctx.clearRect(0,0,FW,FH);
-    for (var i=0;i<fDots.length;i++){
-      var d=fDots[i], tx, ty, k;
-      if (ringMode){
-        var step2=6.2832/fDots.length;
-        var ra=(i*step2)+t*0.42;
-        tx=ring.cx+Math.cos(ra)*ring.r;
-        ty=ring.cy+Math.sin(ra)*ring.r;
-        if (near){
-          var ux=tx-mouse.x, uy=ty-mouse.y, ul=Math.sqrt(ux*ux+uy*uy)||1;
-          var push=Math.max(0,1-ul/240)*190;
-          tx+=ux/ul*push; ty+=uy/ul*push;
-        }
-        k=near?0.075:0.10;
-      } else {
-        var a=d.seed+t*d.sp*0.55;
-        tx=cx+Math.cos(a)*wr*d.rad+Math.cos(t*0.21+d.seed*2)*16;
-        ty=cy+Math.sin(a*0.92)*wr*d.rad*0.72+Math.sin(t*0.17+d.seed*3)*16;
-        if (mouse.on){
-          var mx=tx-mouse.x, my=ty-mouse.y, m2=mx*mx+my*my;
-          if (m2<22500){ var md=Math.sqrt(m2)||1, push=(150-md)*1.7; tx+=mx/md*push; ty+=my/md*push; }
-        }
-        k=0.055;
+    if (!ringMode){
+      for (var k=0;k<slots.length;k++){
+        if (!slots[k].on && seqDone && now-sinceSeq > SLOT_START[k] && now>slots[k].retryAt){ slots[k].retryAt=now+900; startWord(k,now); }
       }
-      d.x+=(tx-d.x)*Math.min(1,k*step); d.y+=(ty-d.y)*Math.min(1,k*step);
-      var s=d.k===0?base*1.7:base*1.1;
-      fctx.globalAlpha=(d.ac?0.62:0.40)*fluidAlpha;
+      if (nextReplaceAt===0) nextReplaceAt = now + NEXT_WORD_GAP*(0.85+Math.random()*0.5);
+      if (now>nextReplaceAt && slots[0].on){
+        startWord(0,now);
+        nextReplaceAt = now + NEXT_WORD_GAP*(0.85+Math.random()*0.5);
+      }
+    }
+    for (var kv=0;kv<slots.length;kv++){ var sv=slots[kv];
+      var want=(sv.on&&!ringMode)?1:0;
+      sv.vis += (want-sv.vis)*Math.min(1,dt*7); }
+    fctx.clearRect(0,0,FW,FH);
+    var base=innerWidth<700?1.35:1.95;
+    for (var i=0;i<fDots.length;i++){
+      var d=fDots[i], tx, ty, k3;
+      if (ringMode){
+        var step2=6.2832/fDots.length, ra=(i*step2)+t*0.42;
+        tx=ring.cx+Math.cos(ra)*ring.r; ty=ring.cy+Math.sin(ra)*ring.r;
+        if (near){ var ux=tx-mouse.x, uy=ty-mouse.y, ul=Math.sqrt(ux*ux+uy*uy)||1, push=Math.max(0,1-ul/240)*190;
+          tx+=ux/ul*push; ty+=uy/ul*push; }
+        k3=near?0.075:0.10;
+      } else {
+        var s=slots[d.grp];
+        if (!s.on || !s.pts){ tx=d.x; ty=d.y; k3=0.02; }
+        else {
+          var p=s.pts[i% s.pts.length] || [0,0];
+          if (s.state==='form'){ tx=s.cx+p[0]; ty=s.cy+p[1]; k3=0.085; }
+          else if (s.state==='shatter'){
+            var e2=Math.min(1,(now-s.t0)/900), dd=(0.4+e2*1.6);
+            tx=s.cx+p[0]+Math.cos(d.seed*3.7)*260*dd;
+            ty=s.cy+p[1]+Math.sin(d.seed*2.3)*200*dd;
+            k3=0.05;
+          } else if (s.state==='react'){ tx=s.cx+p[0]*0.9; ty=s.cy+p[1]*0.9; k3=0.09; }
+          else { tx=s.cx+p[0]; ty=s.cy+p[1]; k3=0.07; }
+          if (mouse.on && s.state!=='shatter'){
+            var mx=tx-mouse.x, my=ty-mouse.y, m2=mx*mx+my*my;
+            if (m2<12000){ var md=Math.sqrt(m2)||1, ps=(110-md)*1.2; tx+=mx/md*ps; ty+=my/md*ps; }
+          }
+        }
+      }
+      d.x+=(tx-d.x)*Math.min(1,k3*step); d.y+=(ty-d.y)*Math.min(1,k3*step);
+      if (!ringMode && blockedAt(d.x,d.y)) continue;
+      var sz=d.k===0?base*1.7:base*1.1;
+      fctx.globalAlpha=(d.ac?0.66:0.5)*fluidAlpha*(ringMode?1:slots[d.grp].vis);
       fctx.fillStyle=d.ac?ACCENT:INK;
-      if (d.k===0) fctx.fillRect(d.x-s/2,d.y-s/2,s,s);
-      else { fctx.beginPath(); fctx.arc(d.x,d.y,s/2,0,6.2832); fctx.fill(); }
+      if (d.k===0) fctx.fillRect(d.x-sz/2,d.y-sz/2,sz,sz);
+      else { fctx.beginPath(); fctx.arc(d.x,d.y,sz/2,0,6.2832); fctx.fill(); }
     }
     fctx.globalAlpha=1;
+    for (var k4=0;k4<slots.length;k4++){
+      var sl=slots[k4];
+      if (!sl.on || ringMode) continue;
+      var age=now-sl.t0;
+      if (sl.state==='form' && age>1100){ sl.state='hold'; sl.t0=now; }
+      else if (sl.state==='hold'){
+        if (Math.random()<0.006){ var sp2=fSpot(Math.max(120,sl.ext.w),Math.max(64,sl.ext.h),sl); if (sp2.ok){ sl.tx=sp2.x; sl.ty=sp2.y; } }
+        if (!boxFree(sl.cx,sl.cy,sl.ext.w+28,sl.ext.h+26)){
+          sl.on=false; sl.retryAt=now+600;
+        }
+        sl.cx+=(sl.tx-sl.cx)*Math.min(1,0.35*dt);
+        sl.cy+=(sl.ty-sl.cy)*Math.min(1,0.35*dt);
+      }
+      else if (sl.state==='shatter' && age>900){
+        var gid=['face','wink','heart'][(slotSeq+k4)%3], count2=0;
+        for (var q2=0;q2<fDots.length;q2++) if (fDots[q2].grp===k4) count2++;
+        var g=glyphTargets(gid, innerWidth<700?104:170, count2||1);
+        var gs=fSpot(Math.max(120,g.w),Math.max(64,g.h),sl);
+        if (gs.ok){ sl.cx=gs.x; sl.cy=gs.y; sl.tx=gs.x; sl.ty=gs.y; }
+        sl.pts=g.pts; sl.ext={w:g.w,h:g.h}; sl.state='react'; sl.t0=now; sl.on=!!gs.ok;
+      }
+      else if (sl.state==='react'){
+        var scrolled = (now-lastScroll)<130;
+        if ((sl.pending && scrolled) || age>2600){ startWord(k4,now); }
+      }
+    }
     ringOn=ringMode; fluidArrowSettled=ringMode && !near;
-    if (probe) window.__FLUID_PROBE(performance.now()-probe,fDots.length);
   }
   var SVGNS='http://www.w3.org/2000/svg';
   function markASVG(){
@@ -927,7 +1051,7 @@
 
   var lastScroll=performance.now(), lastY=0, vel=0, petLag=0, petLagTarget=0;
   var settled=false, currentStop=-1, petShown=false;
-  var STEP_MS=950, STEP_SPAN=0.2, STEP_HOLD=0.055;
+  var STEP_MS=880, STEP_SPAN=0.2, STEP_HOLD=0.055;
   var step=0, animating=false, animFrom=0, animTo=0, animStart=0, lastWheelTs=-1e9, touchArmed=true;
   var smooth=0, intro=0, ready=false, last=performance.now(), heroText=false, lastStageY=-1e9, lastStageW=-1;
 
@@ -953,17 +1077,16 @@
     if (autoTimer){ clearTimeout(autoTimer); autoTimer=null; }
     setHeroText(false); if (host) host.style.opacity='1';
     if (hero) hero.classList.add('seq-done');
+    if (stage) stage.style.opacity='0';
     setTimeout(function(){
       if (!stage) return;
-      stage.style.opacity='0';
       ctx.clearRect(0,0,W,H);
       layout();
       fGrid();
-      anchor.ready=false;
-    }, 420);
+    }, 760);
   }
   function stepTarget(i){ return i===0 ? 0 : i*STEP_SPAN + STEP_HOLD; }
-  var AUTO_STEP=1400, autoTimer=null;
+  var AUTO_STEP=1750, autoTimer=null, sinceSeq=0;
   function scheduleAuto(){
     if (autoTimer){ clearTimeout(autoTimer); autoTimer=null; }
     if (seqDone) return;
@@ -1078,8 +1201,11 @@
       var d=p.delay, tt=Math.min(1,Math.max(0,(e-d)/(1-d)));
       var x=pa[0]+(pb[0]-pa[0])*tt, y2=pa[1]+(pb[1]-pa[1])*tt;
       if (st.from!==st.to){
-        var burst=Math.sin(tt*Math.PI)*unit*0.9;
-        x+=Math.cos(p.seed)*burst; y2+=Math.sin(p.seed)*burst;
+        var outP=Math.min(1,tt/0.42), inP=Math.max(0,(tt-0.42)/0.58);
+        var fly=easeOut(outP), land=easeInOut(inP);
+        var R=(Math.min(W,H)*0.34+80)*p.sp;
+        var sx=pa[0]+Math.cos(p.seed)*R*fly, sy=pa[1]+Math.sin(p.seed)*R*fly*0.85;
+        x=sx+(pb[0]-sx)*land; y2=sy+(pb[1]-sy)*land;
       }
       if (bd){
         if (bd.wink && winkAmt>0){
@@ -1176,11 +1302,11 @@
     setHeroText(true);
     if (window.pageYOffset > 2) finishSeq();
     ready=true;
-    scheduleAuto();
+    setTimeout(function(){ if (!seqDone && step===0) advance(); }, 900);
     requestAnimationFrame(draw);
   }
   if (document.fonts && document.fonts.load){
-    document.fonts.load('700 100px Manrope').then(boot).catch(boot);
+    Promise.all([document.fonts.load('700 100px Manrope'), document.fonts.load('700 100px Cairo','احمد صادق هلا تمام يلا')]).then(boot).catch(boot);
   } else boot();
   addEventListener('resize', function(){ layout(); });
 })();
