@@ -1,22 +1,22 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ahmed Sadek — designer and builder</title>
-<meta name="description" content="Ahmed Sadek, second-year dental student at Cairo University. Brand design, posters and campaigns, and the products I build: Senny and senny.qbank.">
+<title>Ahmed Sadek Badawy — designer and builder</title>
+<meta name="description" content="Ahmed Sadek Badawy, second-year dental student at Cairo University. Brand design, posters and campaigns, and the products I build: Senny and senny.qbank.">
 <meta name="theme-color" content="#140C0E">
-<meta name="author" content="Ahmed Sadek">
+<meta name="author" content="Ahmed Sadek Badawy">
 <link rel="canonical" href="https://adsadek9-star.github.io/">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Ahmed Sadek — designer and builder">
+<meta property="og:title" content="Ahmed Sadek Badawy — designer and builder">
 <meta property="og:description" content="Second-year dental student at Cairo University. I design brands, and I build the products I design.">
 <meta property="og:url" content="https://adsadek9-star.github.io/">
 <meta property="og:image" content="https://adsadek9-star.github.io/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Ahmed Sadek — designer and builder">
+<meta name="twitter:title" content="Ahmed Sadek Badawy — designer and builder">
 <meta name="twitter:description" content="Second-year dental student at Cairo University. I design brands, and I build the products I design.">
 <meta name="twitter:image" content="https://adsadek9-star.github.io/assets/og.png">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -26,7 +26,7 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<a class="skip" href="#work">Skip to content</a>
+<a class="skip" href="#work" data-i18n="skip">Skip to content</a>
 
 <div class="bg" aria-hidden="true">
   <span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span>
@@ -36,158 +36,179 @@
 
 <header class="top" id="topbar">
   <a class="brand" href="#top"><img src="assets/mark-solid.svg" alt="" width="13" height="16"> <span>Ahmed Sadek</span></a>
-  <nav aria-label="Sections">
-    <a href="#work">Work</a>
-    <a href="#products">Products</a>
-    <a href="#leadership">Leadership</a>
+  <nav data-i18n-aria="nav.aria" aria-label="Sections">
+    <a href="#work" data-i18n="nav.work">Work</a>
+    <a href="#products" data-i18n="nav.products">Products</a>
+    <a href="#leadership" data-i18n="nav.leadership">Leadership</a>
   </nav>
-  <a class="btn ghost small" href="#contact">Say hello</a>
+  <div class="head-actions">
+    <button class="lang" id="lang" type="button" aria-label="Switch language">
+      <span class="lg is-on" data-lg="en">EN</span><span class="lg-sep" aria-hidden="true">/</span><span class="lg" data-lg="ar">ع</span>
+    </button>
+    <a class="btn ghost small" href="#contact" data-i18n="cta.hello">Say hello</a>
+  </div>
 </header>
 
 <main id="top">
 
   <section class="hero">
-    <p class="eyebrow"><span class="pip" aria-hidden="true"></span>Cairo, Egypt · Kasr Al Ainy</p>
+    <p class="eyebrow" data-i18n="hero.eyebrow"><span class="pip" aria-hidden="true"></span>Helwan, Cairo, Egypt</p>
     <div class="markwrap">
       <div id="mark" class="mark" role="img" aria-label="The Ahmed Sadek mark: the letter A built from one hundred modules"></div>
       <noscript><img src="assets/mark.svg" alt="The Ahmed Sadek mark: the letter A built from one hundred modules" width="260" height="320"></noscript>
     </div>
-    <h1>Ahmed Sadek</h1>
-    <p class="lede">Second-year dental student at Cairo University. I design brands, and I <em>build</em> the products I design.</p>
-    <p class="now">Right now: <a href="#products">Senny</a>, a study planner that 150+ dental students use.</p>
+    <h1>Ahmed Sadek Badawy</h1>
+    <p class="lede" data-i18n="hero.lede">I've got a lot going on at once, and I've stopped apologising for it. Most of what I make starts as a problem I ran into myself.</p>
+    <p class="now" data-i18n="hero.now">Right now: <a href="#products">Senny</a>, a study planner that 150+ dental students use.</p>
     <ul class="legend" aria-label="The three kinds of module in the mark">
-      <li><span class="g sq" aria-hidden="true"></span>design</li>
-      <li><span class="g ci" aria-hidden="true"></span>product</li>
-      <li><span class="g oc" aria-hidden="true"></span>leadership</li>
+      <li data-i18n="legend.design"><span class="g sq" aria-hidden="true"></span>design</li>
+      <li data-i18n="legend.product"><span class="g ci" aria-hidden="true"></span>product</li>
+      <li data-i18n="legend.leadership"><span class="g oc" aria-hidden="true"></span>leadership</li>
     </ul>
-    <div class="scroll" aria-hidden="true"><span>scroll</span><span class="line"></span></div>
+    <div class="scroll" aria-hidden="true"><span data-i18n="hero.scroll">scroll</span><span class="line"></span></div>
   </section>
+
+  <div class="seq-track" id="seq-track" aria-hidden="true"></div>
 
   <section class="sec" id="work">
     <div class="sec-head">
       <p class="idx">01</p>
-      <h2>Visual work</h2>
-      <p class="sec-lede">Six pieces from the last few years: social systems, posters, campaigns. I usually take the whole thing, the idea, the type, the grid, and the file that ships.</p>
+      <h2 data-i18n="work.h2">Visual work</h2>
+      <p class="sec-lede" data-i18n="work.lede">Eight pieces from the last few years: social systems, posters, campaigns. I usually take the whole thing, the idea, the type, the grid, and the file that ships.</p>
     </div>
 
     <div class="work-grid">
-
-      <article class="card" data-project="fodcu">
+      <article class="card" data-project="1">
         <button class="card-open" type="button" aria-haspopup="dialog">
-          <img src="assets/work/fodcu-1.jpg" width="1200" height="342" alt="Facebook post mockups from the FODCU student union media strategy" loading="lazy">
-          <span class="card-meta">
-            <span class="k">Media strategy</span>
-            <span class="t">FODCU Student Union Media Strategy 2025–2026</span>
-            <span class="plus" aria-hidden="true">+</span>
-          </span>
+          <img src="assets/work/01-fifa-world-cup.jpg" width="900" height="1125" data-i18n-alt="alt.01" alt="FIFA World Cup 2026 poster: the trophy on a dark table, lit from behind, with the words The Game Is Rigged." loading="lazy" decoding="async">
         </button>
+        <div class="card-meta">
+          <span class="card-n">01</span>
+          <span class="card-t">Fifa World Cup</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </div>
       </article>
-
-      <article class="card" data-project="fifa-posters">
+      <article class="card" data-project="2">
         <button class="card-open" type="button" aria-haspopup="dialog">
-          <img src="assets/work/fifa-posters-1.jpg" width="1080" height="1350" alt="Poster from the FIFA World Cup 2026 poster series" loading="lazy">
-          <span class="card-meta">
-            <span class="k">Poster series</span>
-            <span class="t">FIFA World Cup 2026 – Posters Series</span>
-            <span class="plus" aria-hidden="true">+</span>
-          </span>
+          <img src="assets/work/02-sports-poster-design.jpg" width="900" height="1125" data-i18n-alt="alt.02" alt="Sports poster: a seated footballer in a red shirt beside a lion, with the headline The Cheetah, Under Control." loading="lazy" decoding="async">
         </button>
+        <div class="card-meta">
+          <span class="card-n">02</span>
+          <span class="card-t">Sports poster design</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </div>
       </article>
-
-      <article class="card" data-project="dental-services">
+      <article class="card" data-project="3">
         <button class="card-open" type="button" aria-haspopup="dialog">
-          <img src="assets/work/dental-services-1.jpg" width="1200" height="600" alt="Social media design for dental services" loading="lazy">
-          <span class="card-meta">
-            <span class="k">Social media</span>
-            <span class="t">Dental Services Social Media Designs</span>
-            <span class="plus" aria-hidden="true">+</span>
-          </span>
+          <img src="assets/work/03-fodcu.jpg" width="900" height="1125" data-i18n-alt="alt.03" alt="FODCU social post mockups: three Facebook posts in a teal identity, including an escape room poster." loading="lazy" decoding="async">
         </button>
+        <div class="card-meta">
+          <span class="card-n">03</span>
+          <span class="card-t">Fodcu</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </div>
       </article>
-
-      <article class="card" data-project="sports-poster">
+      <article class="card" data-project="4">
         <button class="card-open" type="button" aria-haspopup="dialog">
-          <img src="assets/work/sports-poster-1.jpg" width="1200" height="675" alt="Sports poster for the FIFA World Cup 2026" loading="lazy">
-          <span class="card-meta">
-            <span class="k">Poster</span>
-            <span class="t">Sports Poster Design | FIFA World Cup 2026</span>
-            <span class="plus" aria-hidden="true">+</span>
-          </span>
+          <img src="assets/work/04-valentino.jpg" width="900" height="1125" data-i18n-alt="alt.04" alt="Valentino Born in Roma bottle resting on a pink lotus flower against a dark background." loading="lazy" decoding="async">
         </button>
+        <div class="card-meta">
+          <span class="card-n">04</span>
+          <span class="card-t">Valentino</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </div>
       </article>
-
-      <article class="card" data-project="car-ad">
+      <article class="card" data-project="5">
         <button class="card-open" type="button" aria-haspopup="dialog">
-          <img src="assets/work/car-ad-1.jpg" width="1200" height="857" alt="Night-scene visual for the Nissan Sunny ad concept" loading="lazy">
-          <span class="card-meta">
-            <span class="k">Ad visual</span>
-            <span class="t">Car Visual Ad</span>
-            <span class="plus" aria-hidden="true">+</span>
-          </span>
+          <img src="assets/work/05-verse-visual.jpg" width="900" height="1125" data-i18n-alt="alt.05" alt="Verse visual: a figure silhouetted in flight inside a column of light through dark clouds." loading="lazy" decoding="async">
         </button>
+        <div class="card-meta">
+          <span class="card-n">05</span>
+          <span class="card-t">Verse visual</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </div>
       </article>
-
-      <article class="card" data-project="skincare">
+      <article class="card" data-project="6">
         <button class="card-open" type="button" aria-haspopup="dialog">
-          <img src="assets/work/skincare-1.jpg" width="1200" height="857" alt="Sun protection campaign visual for Nivea" loading="lazy">
-          <span class="card-meta">
-            <span class="k">Campaign</span>
-            <span class="t">Skincare Awareness Campaign</span>
-            <span class="plus" aria-hidden="true">+</span>
-          </span>
+          <img src="assets/work/06-concept-visual.jpg" width="900" height="1125" data-i18n-alt="alt.06" alt="Concept visual: a white and red sneaker balanced on a crushed can against a bright sky." loading="lazy" decoding="async">
         </button>
+        <div class="card-meta">
+          <span class="card-n">06</span>
+          <span class="card-t">Concept visual</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </div>
       </article>
-
+      <article class="card" data-project="7">
+        <button class="card-open" type="button" aria-haspopup="dialog">
+          <img src="assets/work/07-dental-services.jpg" width="900" height="1125" data-i18n-alt="alt.07" alt="Dental services design: a smiling tooth character with sunglasses next to an Arabic headline about your dentist being your friend." loading="lazy" decoding="async">
+        </button>
+        <div class="card-meta">
+          <span class="card-n">07</span>
+          <span class="card-t">Dental services</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </div>
+      </article>
+      <article class="card" data-project="8">
+        <button class="card-open" type="button" aria-haspopup="dialog">
+          <img src="assets/work/08-green-office.jpg" width="900" height="1125" data-i18n-alt="alt.08" alt="Green Office identity: the leaf-and-G mark with the faculty crest, the GREEN OFFICE wordmark and the Arabic faculty line." loading="lazy" decoding="async">
+        </button>
+        <div class="card-meta">
+          <span class="card-n">08</span>
+          <span class="card-t">Green Office</span>
+          <span class="plus" aria-hidden="true">+</span>
+        </div>
+      </article>
     </div>
+
   </section>
 
   <section class="sec" id="products">
     <div class="sec-head">
       <p class="idx">02</p>
-      <h2>Digital products</h2>
-      <p class="sec-lede">Two apps, both live, both used by my batch and by students I have never met.</p>
+      <h2 data-i18n="prod.h2">Digital products</h2>
+      <p class="sec-lede" data-i18n="prod.lede">Two apps, both live, both used by my batch and by students I have never met.</p>
     </div>
 
     <article class="case">
       <div class="case-top">
-        <span class="pill">Live</span>
+        <span class="pill" data-i18n="live.1">Live</span>
         <h3>Senny</h3>
-        <p class="case-sub">A study planner for dental students. Free, and built for the way a dental week actually goes.</p>
+        <p class="case-sub" data-i18n="senny.sub">A study planner for dental students. Free, and built for the way a dental week actually goes.</p>
       </div>
       <div class="case-body">
         <div class="case-text">
-          <p>I built Senny because I kept losing track of my own lectures. I didn't know which ones were already taken, or how much was left before an exam, so I drew a box for every lecture in a notebook. Friends asked me to copy the page for them.</p>
-          <p>The notebook broke the first time an errand moved my day. So the boxes became an app: the week, the exams, every subject, a focus timer, and a board you can draw on, with a dictionary beside it.</p>
+          <p data-i18n="senny.p1">I built Senny because I kept losing track of my own lectures. I didn't know which ones were already taken, or how much was left before an exam, so I drew a box for every lecture in a notebook. Friends asked me to copy the page for them.</p>
+          <p data-i18n="senny.p2">The notebook broke the first time an errand moved my day. So the boxes became an app: the week, the exams, every subject, a focus timer, and a board you can draw on, with a dictionary beside it.</p>
           <ul class="facts">
-            <li><b>150+</b><span>students using it</span></li>
-            <li><b>Years 1–6</b><span>and other universities</span></li>
-            <li><b>Free</b><span>no plan, no card</span></li>
+            <li><b data-i18n="senny.f1b">150+</b><span data-i18n="senny.f1s">students using it</span></li>
+            <li><b data-i18n="senny.f2b">Years 1–6</b><span data-i18n="senny.f2s">and other universities</span></li>
+            <li><b data-i18n="senny.f3b">Free</b><span data-i18n="senny.f3s">no plan, no card</span></li>
           </ul>
           <ul class="chips">
-            <li>Week planner</li><li>Exam countdown</li><li>Subject pages</li>
-            <li>Focus timer</li><li>Boards &amp; mind maps</li><li>Medical dictionary</li>
+            <li data-i18n="chip.1">Week planner</li><li data-i18n="chip.2">Exam countdown</li><li data-i18n="chip.3">Subject pages</li>
+            <li data-i18n="chip.4">Focus timer</li><li data-i18n="chip.5">Boards &amp; mind maps</li><li data-i18n="chip.6">Medical dictionary</li>
           </ul>
-          <a class="btn" href="https://adsadek9-star.github.io/app" target="_blank" rel="noopener">Open Senny <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="https://adsadek9-star.github.io/app" target="_blank" rel="noopener" data-i18n="senny.cta">Open Senny <span aria-hidden="true">↗</span></a>
         </div>
         <figure class="phone">
-          <img src="assets/senny/senny-phone.png" width="390" height="844" alt="The Senny welcome screen on a phone" loading="lazy">
+          <img src="assets/senny/senny-phone.png" width="390" height="844" data-i18n-alt="alt.phone" alt="The Senny welcome screen on a phone" loading="lazy">
         </figure>
       </div>
     </article>
 
     <article class="qbank">
       <div class="qbank-text">
-        <span class="pill quiet">Live</span>
+        <span class="pill quiet" data-i18n="qbank.live">Live</span>
         <h3>senny.qbank</h3>
-        <p class="case-sub">A question bank for second year.</p>
-        <p>3,000 multiple-choice questions across six subjects, with a timed mock exam, spaced review, and a plain explanation after every answer, including the mistake most people make.</p>
-        <p class="small">Built on the same accounts as Senny, so points and progress carry over.</p>
-        <a class="btn ghost" href="https://adsadek9-star.github.io/senny.qbank/" target="_blank" rel="noopener">Open the question bank <span aria-hidden="true">↗</span></a>
+        <p class="case-sub" data-i18n="qbank.sub">A question bank for second year.</p>
+        <p data-i18n="qbank.p">3,000 multiple-choice questions across six subjects, with a timed mock exam, spaced review, and a plain explanation after every answer, including the mistake most people make.</p>
+        <p class="small" data-i18n="qbank.small">Built on the same accounts as Senny, so points and progress carry over.</p>
+        <a class="btn ghost" href="https://adsadek9-star.github.io/senny.qbank/" target="_blank" rel="noopener" data-i18n="qbank.cta">Open the question bank <span aria-hidden="true">↗</span></a>
       </div>
       <ul class="facts mini">
-        <li><b>3,000</b><span>questions</span></li>
-        <li><b>6</b><span>subjects</span></li>
-        <li><b>Year 2</b><span>only, for now</span></li>
+        <li><b data-i18n="qbank.f1b">3,000</b><span data-i18n="qbank.f1s">questions</span></li>
+        <li><b data-i18n="qbank.f2b">6</b><span data-i18n="qbank.f2s">subjects</span></li>
+        <li><b data-i18n="qbank.f3b">Year 2</b><span data-i18n="qbank.f3s">only, for now</span></li>
       </ul>
     </article>
   </section>
@@ -195,36 +216,40 @@
   <section class="sec" id="leadership">
     <div class="sec-head">
       <p class="idx">03</p>
-      <h2>Leadership &amp; initiatives</h2>
-      <p class="sec-lede">The work that isn't on Behance.</p>
+      <h2 data-i18n="lead.h2">Leadership &amp; initiatives</h2>
+      <p class="sec-lede" data-i18n="lead.lede">The work that isn't on Behance.</p>
     </div>
 
     <ol class="lead">
       <li>
-        <h3>Media co-head, FODCU Student Union</h3>
-        <p>I run the media side of my faculty's student union: the season plan, the posts, the conference identities, and the people who make them.</p>
+        <h3 data-i18n="lead1.h">Media co-head, FODCU Student Union</h3>
+        <p data-i18n="lead1.p">I run the media side of my faculty's student union: the season plan, the posts, the conference identities, and the people who make them.</p>
       </li>
       <li>
-        <h3>Year-2 batch representative, Kasr Al Ainy</h3>
-        <p>I represent my year: exam schedules, lecture updates, and the group chat that never sleeps.</p>
+        <h3 data-i18n="lead2.h">Year-2 batch representative, Kasr Al Ainy</h3>
+        <p data-i18n="lead2.p">I represent my year: exam schedules, lecture updates, and the group chat that never sleeps.</p>
       </li>
       <li>
-        <h3>Founder, Brliin Studio</h3>
-        <p>A small design studio I started and still run, taking on social systems and poster work.</p>
+        <h3 data-i18n="lead3.h">Founder, Brliin Studio</h3>
+        <p data-i18n="lead3.p">A small design studio I started and still run, taking on social systems and poster work.</p>
       </li>
     </ol>
 
     <ul class="also">
-      <li><b>Green Office</b><span>Rebuilt the visual identity of the faculty's environment office.</span></li>
-      <li><b>Orientation day</b><span>Helped organise the welcome for the incoming batch.</span></li>
-      <li><b>Conferences</b><span>Organiser at KMC Horizon and Bara El Dars.</span></li>
+      <li><b>Green Office</b><span data-i18n="also1.s">Rebuilt the visual identity of the faculty's environment office.</span></li>
+      <li><b data-i18n="also2.b">Orientation day</b><span data-i18n="also2.s">Helped organise the welcome for the incoming batch.</span></li>
+      <li><b data-i18n="also3.b">Conferences</b><span data-i18n="also3.s">Organiser at KMC Horizon and Bara El Dars.</span></li>
     </ul>
   </section>
 
+  <div class="closing-block">
+    <p class="closing" data-i18n="closing">I'm 20 and I study dentistry in Cairo. I'm not a programmer, but I build systems anyway. Give me a messy idea and I'll come back with something people actually open. I'd rather finish one real thing than start five impressive ones, and I care about the people I build with more than the thing itself.</p>
+  </div>
+
   <section class="contact" id="contact">
     <p class="idx">04</p>
-    <h2>Say <em>hello</em></h2>
-    <p class="contact-lede">Email is the fastest way to reach me. I read everything.</p>
+    <h2 data-i18n="contact.h2">Say <em>hello</em></h2>
+    <p class="contact-lede" data-i18n="contact.lede">Email is the fastest way to reach me. I read everything.</p>
     <a class="mail" href="mailto:ahmed_sadek@dentistry.cu.edu.eg">ahmed_sadek@dentistry.cu.edu.eg</a>
     <ul class="socials">
       <li><a href="https://www.behance.net/Brliin" target="_blank" rel="noopener">Behance</a></li>
@@ -235,8 +260,8 @@
       <li><a href="https://www.facebook.com/ahmed.sadek.badawy" target="_blank" rel="noopener">Facebook</a></li>
     </ul>
     <footer>
-      <p>© 2026 Ahmed Sadek · Cairo, Egypt</p>
-      <p>One page. No build step.</p>
+      <p data-i18n="footer.1">© 2026 Ahmed Sadek Badawy · Cairo, Egypt</p>
+      <p data-i18n="footer.2">One page. No build step.</p>
     </footer>
   </section>
 
@@ -244,14 +269,20 @@
 
 <dialog id="proj" class="proj" aria-labelledby="proj-title">
   <div class="proj-inner">
-    <button class="proj-close" type="button" aria-label="Close">✕</button>
+    <button class="proj-close" type="button" data-i18n-aria="dlg.close" aria-label="Close">✕</button>
     <p class="k" id="proj-kind"></p>
-    <h2 id="proj-title"></h2>
+    <div class="proj-head">
+      <h2 id="proj-title"></h2>
+      <a class="btn ghost small" id="proj-link" href="#" target="_blank" rel="noopener">View on Behance <span aria-hidden="true">↗</span></a>
+    </div>
     <p class="proj-desc" id="proj-desc"></p>
     <div class="proj-imgs" id="proj-imgs"></div>
-    <a class="btn ghost" id="proj-link" href="#" target="_blank" rel="noopener">View on Behance <span aria-hidden="true">↗</span></a>
   </div>
 </dialog>
+
+<canvas id="pet" width="112" height="128" aria-hidden="true"></canvas>
+<div id="pet-bubble" aria-hidden="true"><canvas id="pet-icon" width="96" height="96"></canvas></div>
+<div id="pet-note" aria-hidden="true"><span class="pet-arrow"></span><span class="pet-line" dir="ltr">email me, I reply fast</span></div>
 
 <script src="assets/mark-data.js"></script>
 <script src="main.js"></script>
