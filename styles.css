@@ -449,9 +449,9 @@ html[dir="rtl"] .closing{max-width:56ch}
 
 
 /* ---------------- particle sequence + companion ---------------- */
-.seq-track{height:230vh}
+.seq-track{display:none}
 #mark{transition:opacity .4s ease}
-.seq-stage{position:fixed;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+.seq-stage{position:fixed;inset:0;width:100%;height:100%;z-index:3;pointer-events:none;transition:opacity .4s ease}
 .hero.seq-auto .eyebrow,.hero.seq-auto h1,.hero.seq-auto .lede,.hero.seq-auto .now,.hero.seq-auto .legend,.hero.seq-auto .scroll{opacity:0;transition:opacity .5s ease}
 #pet{position:fixed;right:clamp(12px,2.4vw,30px);top:50%;width:56px;height:64px;margin-top:-32px;z-index:40;opacity:0;transition:opacity .45s;pointer-events:none}
 #pet-bubble{position:fixed;right:calc(clamp(12px,2.4vw,30px) + 62px);top:50%;margin-top:-27px;width:54px;height:54px;z-index:40;opacity:0;transform:translateX(12px) scale(.9);transition:opacity .35s,transform .35s;pointer-events:none;background:var(--ground);border:1px solid var(--line);border-radius:50%;padding:9px}
@@ -468,10 +468,13 @@ html[dir="rtl"] .closing{max-width:56ch}
 #pet-note.is-ar{flex-direction:row-reverse}
 #pet-note.is-ar .pet-arrow{transform:rotate(180deg)}
 #pet-note.is-ar .pet-line{font-family:'Cairo',var(--font);font-size:17px;letter-spacing:0}
+@media (max-width:1099px){
+  #pet{right:10px;width:46px;height:52px;margin-top:-26px;padding:8px 7px;background:rgba(20,12,14,.88);border:1px solid var(--line);border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+  #pet-bubble{right:64px;width:42px;height:42px;margin-top:-21px;padding:7px;background:rgba(20,12,14,.94)}
+}
 @media (max-width:700px){
-  .seq-track{height:190vh}
-  #pet{width:40px;height:46px;margin-top:-23px;right:10px}
-  #pet-bubble{width:42px;height:42px;margin-top:-21px;right:56px;padding:7px}
+  #pet{width:40px;height:46px;margin-top:-23px;right:8px;padding:7px 6px}
+  #pet-bubble{width:38px;height:38px;margin-top:-19px;right:56px;padding:6px}
   #pet-note .pet-line{font-size:12.5px;padding:5px 10px}
   #pet-note.is-ar .pet-line{font-size:15px}
 }

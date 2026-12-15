@@ -706,7 +706,7 @@
   }
   var seqDone=false;
   function finishSeq(){ if (seqDone) return; seqDone=true; setHeroText(false); if (host) host.style.opacity='1'; }
-  function cancelAuto(){ if (auto){ auto=false; } }
+  function cancelAuto(){ if (auto){ auto=false; finishSeq(); } }
   addEventListener('wheel', cancelAuto, {passive:true});
   addEventListener('touchmove', cancelAuto, {passive:true});
   addEventListener('keydown', cancelAuto);
@@ -746,8 +746,9 @@
       target = autoStart===null?0:Math.min(1,(now-autoStart)/AUTO_MS);
       if (target>=1){ auto=false; finishSeq(); }
     } else {
-      target = seqDone ? 1 : Math.max(0,Math.min(1,(y-startAt)/Math.max(1,trackH-innerHeight*0.5)));
-      setHeroText(!seqDone && smooth<0.9);
+      target = seqDone ? 1 : 0;
+      if (!seqDone && y>4) finishSeq();
+      setHeroText(!seqDone);
     }
     smooth += (target-smooth)*Math.min(1,dt*6.5);
     if (!seqDone && smooth>=0.995) finishSeq();
@@ -832,7 +833,7 @@
     if (pet){
       petLagTarget*=0.94;
       petLag += (petLagTarget-petLag)*Math.min(1,dt*8);
-      var petOn = seqDone && y>startAt;
+      var petOn = seqDone && y>innerHeight*0.6 && (innerWidth>=1100 || (settled && sectionAt()!==-1));
       if (petOn!==petShown){ petShown=petOn; pet.style.opacity=petOn?'0.92':'0'; }
       settled=(now-lastScroll)>650;
       var idx=sectionAt();
@@ -877,6 +878,7 @@
   function boot(){
     layout();
     host.style.opacity='0';
+    if (AUTOPLAY) setHeroText(true);
     ready=true;
     requestAnimationFrame(draw);
   }
