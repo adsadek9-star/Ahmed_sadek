@@ -491,7 +491,7 @@
     var size = Math.min(mr.height || 320, H*0.58);
     unit = Math.min(size/16, (mr.width || 280)/14);
     cx0 = mr.left + mr.width/2; cy0 = mr.top + mr.height/2;
-    for (var a=0;a<mods.length;a++){ mods[a].cx = (mods[a].c+0.5)*unit; mods[a].cy = (mods[a].r+0.5)*unit; }
+    for (var a=0;a<mods.length;a++){ mods[a].cx = (mods[a].c+0.5-7)*unit; mods[a].cy = (mods[a].r+0.5-8)*unit; }
     for (var b=0;b<P.length;b++){
       var p=P[b], mm=mods[p.mi];
       p.lx = mm.cx + p.ox*unit; p.ly = mm.cy + p.oy*unit;
@@ -578,7 +578,7 @@
       if(q[1]<miny)miny=q[1]; if(q[1]>maxy)maxy=q[1]; }
     var bw=Math.max(1,maxx-minx), bh=Math.max(1,maxy-miny);
     var targetH=(spec.type==='glyph')?H*0.42:(spec.text && spec.text.length<=3?H*0.30:H*0.235);
-    var sc=Math.min(targetH/bh,(W*0.86)/bw);
+    var sc=Math.min(targetH/bh,(W*0.88)/bw,(H*0.72)/bh);
     var mcx=(minx+maxx)/2, mcy=(miny+maxy)/2;
     var norm=function(arr){ return arr.map(function(q){ return [(q[0]-mcx)*sc,(q[1]-mcy)*sc]; }); };
     var rec={A:norm(A.pts), B:B?norm(B.pts):null, parts:A.parts, wave:null};
@@ -595,7 +595,7 @@
     var pi=P.map(function(_,i){return i;}).sort(function(a,b){ return ang(P[a].lx,P[a].ly,cx0,cy0)-ang(P[b].lx,P[b].ly,cx0,cy0); });
     var qi=rec.A.map(function(_,i){return i;}).sort(function(a,b){ return ang(rec.A[a][0],rec.A[a][1],0,0)-ang(rec.A[b][0],rec.A[b][1],0,0); });
     var nA=rec.A.length, A2=new Array(N), parts2=new Array(N);
-    for (var i=0;i<N;i++){ var src=qi[i%nA]; A2[pi[i]]=rec.A[src]; parts2[pi[i]]=rec.parts[src]; }
+    for (var i=0;i<N;i++){ var src=qi[Math.min(nA-1, Math.floor(i*nA/N))]; A2[pi[i]]=rec.A[src]; parts2[pi[i]]=rec.parts[src]; }
     var B2=null;
     if (rec.B){
       B2=new Array(N);

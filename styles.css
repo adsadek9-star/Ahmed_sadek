@@ -384,8 +384,17 @@ footer p{margin:0}
 }
 
 /* short viewports: keep the hero inside the fold */
+@media (max-height:900px){
+  .hero{padding-top:clamp(64px,10vh,104px);padding-bottom:clamp(40px,7vh,72px)}
+  .markwrap{width:clamp(120px,17vh,200px);margin:clamp(10px,2vh,20px) 0 clamp(16px,3vh,32px)}
+  h1{font-size:clamp(34px,5.4vw,64px)}
+  .lede{margin-top:14px}
+  .now{margin-top:12px}
+  .legend{margin-top:14px}
+}
 @media (max-height:780px){
-  .markwrap{width:clamp(140px,16vw,200px)}
+  .markwrap{width:clamp(110px,16vh,168px)}
+  h1{font-size:clamp(30px,4.8vw,52px)}
   .scroll{display:none}
 }
 
