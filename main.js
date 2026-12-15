@@ -155,7 +155,7 @@
   onScroll();
 
   /* ---------------- reveal on scroll ---------------- */
-  var revealables = document.querySelectorAll('.sec-head, .card, .case, .qbank, .lead li, .also li, .contact > *');
+  var revealables = document.querySelectorAll('.sec-head, .card, .case, .qbank, .lead li, .also li, .contact > *, .about');
   if (!reduce && 'IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
@@ -283,32 +283,43 @@
 
   /* ---------------- language ---------------- */
   var AR = {
- "skip": "تخطَّ إلى المحتوى",
- "nav.work": "العمل",
+ "skip": "روح على المحتوى",
+ "nav.work": "الشغل",
  "nav.products": "المنتجات",
  "nav.leadership": "القيادة",
- "cta.hello": "تواصل معي",
+ "cta.hello": "قولّي أهلاً",
  "hero.eyebrow": "<span class=\"pip\" aria-hidden=\"true\"></span>حلوان، القاهرة، مصر",
- "hero.lede": "عندي دائمًا أكثر من شيء يحدث في وقت واحد، وقد توقفت عن الاعتذار عن ذلك. معظم ما أصنعه يبدأ من مشكلة واجهتها بنفسي.",
- "hero.now": "حاليًا: <a href=\"#products\">Senny</a>، مخطّط مذاكرة يستخدمه أكثر من 150 طالبًا في طب الأسنان.",
+  "about.eyebrow": "<span class=\"pip\" aria-hidden=\"true\"></span>حلوان، القاهرة، مصر",
+ "about.line": "طالب في سنة تانية طب أسنان في جامعة القاهرة. بصمّم براندات، وبعمل المنتجات اللي بصمّمها.",
+ "about.alt": "احمد صادق بدوي في الشارع ليلًا",
+ "hero.lede": "بصمّم البراند وبعمل المنتجات اللي بصمّمها، وطلاب طب الأسنان بيستخدموها",
+ "about.name": "احمد صادق بدوي",
+ "card.1.line": "فكرة وإدارة فنية وتصميم بوسترات / فوتوشوب ومعالجة صور / خمس بوسترات مفهومية عن القدرة والسلطة والفساد والإرث وأسطورة الكورة.",
+ "card.2.line": "فكرة وإدارة فنية وتصميم بوستر / بوستر ماتش غير رسمي بين مصر وإيران، وصلاح رمز للتحكّم، ومبني على فكرة ترويض الفهد.",
+ "card.3.line": "إدارة فنية وإدارة ميديا كمؤسس Brliin Studio / استراتيجية ميديا الاتحاد 2025-2026 ومخرجاتها على السوشيال.",
+ "card.4.line": "تصميم جرافيك جوه فريق Bold Frames / مشروع غير رسمي لعطر Valentino، ڤيجوال منتج ثلاثي الأبعاد وتصميم السوشيال.",
+ "card.5.line": "فكرة وتصميم سوشيال ميديا / ڤيجوال مفهومي اتعمل كبوست إنستجرام.",
+ "card.6.line": "تصميم بصري وبوستر / عمل بوستر عن الحب والفقدان.",
+ "card.7.line": "تصميم بوستات سوشيال ميديا / شغل سوشيال ميديا لعيادة أسنان.",
+ "hero.now": "دلوقتي: <a href=\"#products\">Senny</a>، مخطّط مذاكرة بيستخدمه أكتر من 150 طالب في طب الأسنان.",
  "legend.design": "تصميم",
  "legend.product": "منتج",
  "legend.leadership": "قيادة",
  "hero.scroll": "مرّر",
- "work.h2": "الأعمال البصرية",
- "work.lede": "ثمانية أعمال من السنوات الأخيرة: أنظمة سوشيال ميديا، وبوسترات، وحملات. أتولّى العمل عادةً من أوله إلى آخره: الفكرة، والخط، والشبكة، والملف الذي يُنشر.",
+ "work.h2": "الشغل البصري",
+ "work.lede": "سبع شغلانات من آخر كام سنة: أنظمة سوشيال ميديا، وبوسترات، وحملات. عادةً بمسك الشغلة من أولها لآخرها: الفكرة، والخط، والشبكة، والملف اللي بيتنشر.",
  "prod.h2": "المنتجات الرقمية",
- "prod.lede": "تطبيقان، كلاهما يعمل الآن، ويستخدمهما دفعتي وطلاب لم أقابلهم.",
- "live.1": "يعمل الآن",
- "senny.sub": "مخطّط مذاكرة لطلاب طب الأسنان. مجاني، ومبني على شكل الأسبوع الحقيقي في الكلية.",
- "senny.p1": "بنيت Senny لأني كنت أضيّع حساب محاضراتي. لم أكن أعرف أيّها أُخذ بالفعل، ولا كم بقي قبل الامتحان، فرسمت مربّعًا لكل محاضرة في كشكول. ثم طلب مني أصدقائي أن أنسخ لهم الصفحة.",
- "senny.p2": "انكسر الكشكول أول مرة تحرّك يومي بسبب مشوار. فتحوّلت المربّعات إلى تطبيق: الأسبوع، والامتحانات، وكل مادة، ومؤقّت تركيز، ولوح يمكنك الرسم عليه، وبجانبه قاموس.",
+ "prod.lede": "تطبيقين، الاتنين شغالين دلوقتي، وبيستخدموهم دفعتي وطلبة ما شفتهاش.",
+ "live.1": "شغال دلوقتي",
+ "senny.sub": "مخطّط مذاكرة لطلبة طب الأسنان. ببلاش، ومبني على شكل الأسبوع الحقيقي في الكلية.",
+ "senny.p1": "عملت Senny لأني كنت بضيّع حساب محاضراتي. ما كنتش عارف أنهي واحدة اتاخدت فعلًا، ولا فاضل كام قبل الامتحان، فرسمت مربّع لكل محاضرة في كشكول. وبعدها صحابي طلبوا مني أنسخلهم الصفحة.",
+ "senny.p2": "الكشكول اتكسر أول مرة يومي اتغيّر بسبب مشوار. فحوّلت المربّعات لتطبيق: الأسبوع، والامتحانات، وكل مادة، ومؤقّت تركيز، ولوح ترسم عليه، وجنبه قاموس.",
  "senny.f1b": "150+",
- "senny.f1s": "طالبًا يستخدمه",
+ "senny.f1s": "طالب بيستخدمه",
  "senny.f2b": "السنوات 1–6",
- "senny.f2s": "وجامعات أخرى",
+ "senny.f2s": "وجامعات تانية",
  "senny.f3b": "مجاني",
- "senny.f3s": "بلا خطة ولا بطاقة",
+ "senny.f3s": "بلا خطة ولا كارت",
  "chip.1": "مخطّط الأسبوع",
  "chip.2": "عدّاد الامتحانات",
  "chip.3": "صفحات المواد",
@@ -317,32 +328,32 @@
  "chip.6": "قاموس طبي",
  "senny.cta": "افتح Senny <span aria-hidden=\"true\">↗</span>",
  "qbank.live": "يعمل الآن",
- "qbank.sub": "بنك أسئلة للسنة الثانية.",
- "qbank.p": "3,000 سؤال اختيار من متعدد في ست مواد، مع امتحان تجريبي مؤقّت، ومراجعة متباعدة، وشرح واضح بعد كل إجابة، بما في ذلك الخطأ الشائع.",
- "qbank.small": "يعمل على نفس حسابات Senny، فالنقاط والتقدّم ينتقلان معك.",
+ "qbank.sub": "بنك أسئلة للسنة التانية.",
+ "qbank.p": "3,000 سؤال اختيار من متعدد في ست مواد، مع امتحان تجريبي بمؤقّت، ومراجعة متباعدة، وشرح واضح بعد كل إجابة، وكمان الغلطة الشايعة.",
+ "qbank.small": "بيشتغل على نفس حسابات Senny، فالنقط والتقدّم بيمشوا معاك.",
  "qbank.cta": "افتح بنك الأسئلة <span aria-hidden=\"true\">↗</span>",
  "qbank.f1b": "3,000",
  "qbank.f1s": "سؤال",
  "qbank.f2b": "6",
  "qbank.f2s": "مواد",
  "qbank.f3b": "السنة الثانية",
- "qbank.f3s": "حاليًا فقط",
+ "qbank.f3s": "دلوقتي بس",
  "lead.h2": "القيادة والمبادرات",
- "lead.lede": "العمل الذي لا يوجد على Behance.",
+ "lead.lede": "شغل مش موجود على Behance.",
  "lead1.h": "رئيس الإعلام المشارك، اتحاد طلاب طب الأسنان",
- "lead1.p": "أدير الجانب الإعلامي في اتحاد كلية طب الأسنان: خطة الموسم، والبوستات، وهويات المؤتمرات، والفريق الذي ينفّذها.",
+ "lead1.p": "بمسك الجانب الإعلامي في اتحاد كلية طب الأسنان: خطة الموسم، والبوستات، وهويات المؤتمرات، والفريق اللي بينفّذها.",
  "lead2.h": "ممثّل دفعة السنة الثانية، القصر العيني",
- "lead2.p": "أمثّل دفعتي: جداول الامتحانات، وتحديثات المحاضرات، وجروب لا ينام.",
+ "lead2.p": "بمثّل دفعتي: جداول الامتحانات، وتحديثات المحاضرات، وجروب ما بينامش.",
  "lead3.h": "مؤسّس Brliin Studio",
- "lead3.p": "استوديو تصميم صغير بدأته وما زلت أديره، يعمل على أنظمة السوشيال ميديا والبوسترات.",
- "also1.s": "أعدت بناء الهوية البصرية لمكتب البيئة في الكلية.",
+ "lead3.p": "استوديو تصميم صغير بدأته ولسه بمسكه، بيشتغل على أنظمة السوشيال ميديا والبوسترات.",
+ "also1.s": "عملت الهوية البصرية لمكتب البيئة في الكلية من الأول.",
  "also2.b": "يوم الترحيب",
  "also2.s": "ساعدت في تنظيم الترحيب بالدفعة الجديدة.",
  "also3.b": "المؤتمرات",
  "also3.s": "منظّم في KMC Horizon وبرا الضرس.",
  "closing": "عمري 20 سنة، وأدرس طب الأسنان في القاهرة. لست مبرمجًا، لكني أبني أنظمة على أي حال. أعطني فكرة غير مرتّبة وأعود إليك بشيء يفتحه الناس فعلًا. أفضّل أن أُكمل شيئًا حقيقيًا واحدًا على أن أبدأ خمسة أشياء مبهرة، وأهتم بالذين أبني معهم أكثر من الشيء نفسه.",
- "contact.h2": "قل <em>مرحبًا</em>",
- "contact.lede": "الإيميل أسرع طريقة للوصول إليّ. أقرأ كل شيء.",
+ "contact.h2": "قول <em>أهلاً</em>",
+ "contact.lede": "الإيميل أسرع طريقة توصلني. بقرأ كل حاجة.",
  "footer.1": "© 2026 Ahmed Sadek Badawy · القاهرة، مصر",
  "footer.2": "صفحة واحدة. بلا خطوات بناء.",
  "alt.01": "بوستر كأس العالم 2026: الكأس على طاولة مظلمة مضاءة من الخلف، وعليها عبارة The Game Is Rigged.",
@@ -362,7 +373,7 @@
   var md = document.querySelector('meta[name="description"]');
   var EN_DESC = md ? md.getAttribute('content') : '';
   var AR_TITLE = 'Ahmed Sadek Badawy — أعمال بصرية ومنتجات رقمية';
-  var AR_DESC = 'أحمد صادق بدوي، طالب في السنة الثانية بكلية طب الأسنان، جامعة القاهرة. تصميم هويات وبوسترات وحملات، ومنتجات أبنيها: Senny وsenny.qbank.';
+  var AR_DESC = 'احمد صادق بدوي، طالب في السنة الثانية بكلية طب الأسنان، جامعة القاهرة. تصميم هويات وبوسترات وحملات، ومنتجات أبنيها: Senny وsenny.qbank.';
   var lang = 'en';
 
   var i18nEls = document.querySelectorAll('[data-i18n]');
@@ -393,6 +404,13 @@
       el.setAttribute('aria-label', (ar && AR[k]) ? AR[k] : el.getAttribute('data-en-aria'));
     });
 
+    var nm=document.querySelector('h1 .nm');
+    if (nm){
+      var txEl=nm.querySelectorAll('span[aria-hidden="true"]')[1];
+      nm.classList[ar?'add':'remove']('is-ar');
+      if (txEl) txEl.textContent = ar ? 'احمد صادق بدوي' : 'hmed Sadek Badawy';
+      var h1=nm.closest('h1'); if (h1) h1.setAttribute('aria-label', ar ? 'احمد صادق بدوي' : 'Ahmed Sadek Badawy');
+    }
     document.title = ar ? AR_TITLE : EN_TITLE;
     if (md) md.setAttribute('content', ar ? AR_DESC : EN_DESC);
 
@@ -454,7 +472,8 @@
   var bub = document.getElementById('pet-bubble');
   var iconEl = document.getElementById('pet-icon');
   var bctx = iconEl ? iconEl.getContext('2d') : null;
-  var note = document.getElementById('pet-note');
+  var noteEl0 = document.getElementById('pet-note');
+  var note = noteEl0 || {classList:{add:function(){},remove:function(){}},style:{},querySelector:function(){return null;},offsetWidth:0};
   var noteLine = note ? note.querySelector('.pet-line') : null;
   var hero = host.closest ? host.closest('.hero') : document.querySelector('.hero');
   var track = document.getElementById('seq-track');
@@ -497,12 +516,12 @@
       p.lx = mm.cx + p.ox*unit; p.ly = mm.cy + p.oy*unit;
     }
     maps = {};
-    FDPR = Math.min(window.devicePixelRatio||1, 2);
+    FDPR = Math.min(window.devicePixelRatio||1, innerWidth<700?2:1.5);
     FW = W; FH = H;
     fluid.width = Math.round(FW*FDPR); fluid.height = Math.round(FH*FDPR);
     fluid.style.width = FW+'px'; fluid.style.height = FH+'px';
     fctx.setTransform(FDPR,0,0,FDPR,0,0);
-    fIdx = -2; fTargets = null;
+    fInit(); fGrid(); anchor.ready=false; ring=null;
     drawPet();
   }
   function collect(g,w,h,step){
@@ -528,11 +547,16 @@
       fg(27,9,40,-0.10); fg(41,9,48,-0.02); fg(55,9,44,0.06); fg(69,9,36,0.14);
       g.save(); g.translate(27,64); g.rotate(-0.5); rr(g,-21,-6,27,12,6); g.restore();
     } else if (id==='wink' || id==='winkOpen'){
-      g.lineWidth=7; g.beginPath(); g.arc(50,50,44,0,6.2832); g.stroke();
-      g.beginPath(); g.arc(34,40,6.2,0,6.2832); g.fill();
-      if (id==='wink'){ g.beginPath(); g.moveTo(57,40); g.lineTo(71,40); g.lineWidth=7.5; g.stroke(); }
-      else { g.beginPath(); g.arc(64,40,6.2,0,6.2832); g.fill(); }
-      g.lineWidth=7; g.beginPath(); g.arc(50,48,24,0.18*Math.PI,0.82*Math.PI); g.stroke();
+      g.lineWidth=8; g.beginPath(); g.arc(50,50,44,0,6.2832); g.stroke();
+      if (id==='wink'){
+        g.lineWidth=9; g.lineCap='round';
+        g.beginPath(); g.moveTo(24,40); g.quadraticCurveTo(33,49,42,40); g.stroke();
+      } else {
+        g.lineWidth=9;
+        g.beginPath(); g.moveTo(24,39); g.quadraticCurveTo(33,48,42,39); g.stroke();
+      }
+      g.beginPath(); g.arc(63,38,7.2,0,6.2832); g.fill();
+      g.lineWidth=8; g.beginPath(); g.arc(50,46,22,0.22*Math.PI,0.78*Math.PI); g.stroke();
     } else if (id==='eye'){
       g.lineWidth=7;
       g.beginPath(); g.moveTo(6,50); g.quadraticCurveTo(50,10,94,50); g.quadraticCurveTo(50,90,6,50); g.closePath(); g.stroke();
@@ -550,9 +574,12 @@
         if (k3===0) g.moveTo(vx3,vy3); else g.lineTo(vx3,vy3); }
       g.closePath(); g.fill();
     } else if (id==='arrow'){
-      g.lineWidth=13; g.lineCap='round';
-      g.beginPath(); g.moveTo(16,16); g.lineTo(66,66); g.stroke();
-      g.beginPath(); g.moveTo(91,91); g.lineTo(52,87); g.lineTo(87,52); g.closePath(); g.fill();
+      g.lineCap='round'; g.lineJoin='miter';
+      g.lineWidth=7;                      /* thin shaft: the mask is sampled uniformly, so a thin shaft carries far fewer dots */
+      g.beginPath(); g.moveTo(14,14); g.lineTo(58,58); g.stroke();
+      g.beginPath();                       /* head: two solid barbs meeting at a sharp tip, with a notch behind */
+      g.moveTo(92,92); g.lineTo(46,84); g.lineTo(56,74); g.lineTo(44,64); g.lineTo(84,46);
+      g.closePath(); g.fill();
     }
     g.restore();
   }
@@ -663,24 +690,35 @@
   function easeInOut(t){ return t<0.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2; }
   function easeOut(t){ return 1-Math.pow(1-t,3); }
 
-  /* ---------- fluid companion: one dot field, drifts while scrolling, settles into a shape when motion stops ---------- */
+  /* ---------- companion: one field of dots that keeps travelling ---------- */
   var fluid=document.createElement('canvas');
   fluid.className='fluid-layer'; fluid.setAttribute('aria-hidden','true');
   document.body.appendChild(fluid);
   var fctx=fluid.getContext('2d');
-  var FW=0,FH=0,FDPR=1,fluidAlpha=0,fluidArrowSettled=false,lastFPaint=0;
-  var fDots=[];
-  for (var fd=0;fd<N;fd++){
-    var pm=MODULES[Math.floor(fd/DPM)];
-    fDots.push({k:pm[2], ac:(((fd*37)%100)<12), seed:((fd*97)%360)*Math.PI/180,
-      ph:Math.random()*6.2832, sp:0.55+Math.random()*0.85, x:-999, y:-999});
+  var FW=0,FH=0,FDPR=1,fluidAlpha=0,lastFPaint=0;
+  var fDots=[], gCell=52, gCols=0, gRows=0, grid=null, lastGridY=-1e9, lastGridTs=-1e9;
+  var anchor={x:0,y:0,tx:0,ty:0,ready:false};
+  var mouse={x:-9999,y:-9999,on:false};
+  var ring=null, ringOn=false, fluidArrowSettled=false, bgGlow=null;
+  addEventListener('pointermove', function(e){ mouse.x=e.clientX; mouse.y=e.clientY; mouse.on=true;
+    if (!bgGlow){ bgGlow=document.querySelector('.bg .glow'); }
+    if (bgGlow){ bgGlow.style.setProperty('--mx', e.clientX+'px'); bgGlow.style.setProperty('--my', e.clientY+'px'); }
+  }, {passive:true});
+  addEventListener('pointerleave', function(){ mouse.on=false; }, {passive:true});
+
+  function fCount(){ return innerWidth<700 ? 420 : (innerWidth<1100 ? 600 : 760); }
+  function fInit(){
+    var n=fCount(); fDots=[];
+    for (var i=0;i<n;i++){
+      var mo=MODULES[Math.floor(i*MODULES.length/n)];
+      fDots.push({k:mo[2], ac:(((i*37)%100)<12), seed:((i*97)%360)*Math.PI/180,
+        sp:0.30+((i*53)%100)/100*0.80, rad:0.50+((i*29)%100)/100*0.80,
+        x:FW*0.5, y:FH*0.5});
+    }
   }
-  var FLUID=[{shape:'eye',sel:'.hero'},{shape:'wink',sel:'#work'},{shape:'cup',sel:'#products'},
-             {shape:'spark',sel:'#leadership'},{shape:'arrow',sel:'#contact'}];
-  var FSPEC={eye:{type:'glyph',id:'eye'},wink:{type:'glyph',id:'wink',altGlyph:'winkOpen'},
-             cup:{type:'glyph',id:'cup'},spark:{type:'glyph',id:'spark'},arrow:{type:'glyph',id:'arrow'}};
-  function fluidTargets(key,size){
-    var ck='f:'+key+':'+Math.round(size);
+  var FSPEC={arrow:{type:'glyph',id:'arrow'}};
+  function fluidTargets(key,size,count){
+    var ck='f:'+key+':'+Math.round(size)+':'+count;
     if (maps[ck]) return maps[ck];
     var rec=rawSample(FSPEC[key],false), pts=rec.pts;
     var mnx=1e9,mxx=-1e9,mny=1e9,mxy=-1e9;
@@ -690,135 +728,124 @@
     var sc=Math.min(size/bw,size/bh), mcx=(mnx+mxx)/2, mcy=(mny+mxy)/2;
     var norm=pts.map(function(q){ return [(q[0]-mcx)*sc,(q[1]-mcy)*sc]; });
     var ord=norm.map(function(_,i){return i;}).sort(function(a,b){ return ang(norm[a][0],norm[a][1],0,0)-ang(norm[b][0],norm[b][1],0,0); });
-    var out=new Array(N), n=ord.length;
-    for (var j=0;j<N;j++) out[j]=norm[ord[Math.min(n-1,Math.floor(j*n/N))]];
+    var out=new Array(count), n=ord.length;
+    for (var j=0;j<count;j++) out[j]=norm[ord[Math.min(n-1,Math.floor(j*n/count))]];
     maps[ck]=out; return out;
   }
-  function fluidRects(key){
-    var out=[], els=document.querySelectorAll('p,h1,h2,h3,h4,a,li,button,img,footer,em,strong');
-    var mailEl=key==='arrow'?document.querySelector('#contact .mail'):null;
+  function fGrid(){
+    gCols=Math.ceil(innerWidth/gCell)+1; gRows=Math.ceil(innerHeight/gCell)+1;
+    grid=new Uint8Array(gCols*gRows);
+    var els=document.querySelectorAll('p,h1,h2,h3,h4,a,li,button,img,footer,em,strong');
     for (var i=0;i<els.length;i++){
       var el=els[i];
-      if (el.closest('.seq-stage')||el.closest('.fluid-layer')) continue;
-      if (el.closest('.bg')||el.closest('.progress')||el.closest('.seq-track')) continue;
+      if (el.closest('.seq-stage')||el.closest('.fluid-layer')||el.closest('.bg')) continue;
+      if (el.closest('.progress')||el.closest('.seq-track')) continue;
       if (el.closest('#pet')||el.closest('#pet-bubble')||el.closest('#pet-note')) continue;
-      if (mailEl && (el===mailEl || el.contains(mailEl))) continue;   /* the arrow is meant to point at the email */
       var rs=null;
       try { var rg=document.createRange(); rg.selectNodeContents(el); rs=rg.getClientRects(); } catch(e){}
-      if (rs && rs.length){
-        for (var q=0;q<rs.length;q++){ var r=rs[q];
-          if (r.width<2||r.height<2||r.bottom<-40||r.top>innerHeight+40) continue;
-          out.push(r); if (out.length>260) return out; }
-      } else {
-        var r2=el.getBoundingClientRect();
-        if (r2.width<3||r2.height<3||r2.bottom<-40||r2.top>innerHeight+40) continue;
-        out.push(r2);
+      var list=(rs&&rs.length)?rs:[el.getBoundingClientRect()];
+      for (var q=0;q<list.length;q++){
+        var r=list[q];
+        if (r.width<2||r.height<2||r.bottom<0||r.top>innerHeight) continue;
+        var c0=Math.max(0,((r.left-6)/gCell)|0), c1=Math.min(gCols-1,((r.right+6)/gCell)|0);
+        var r0=Math.max(0,((r.top-6)/gCell)|0), r1=Math.min(gRows-1,((r.bottom+6)/gCell)|0);
+        for (var rr=r0;rr<=r1;rr++){ var row=rr*gCols; for (var cc=c0;cc<=c1;cc++) grid[row+cc]=1; }
       }
     }
-    return out;
+    lastGridY=window.pageYOffset||0; lastGridTs=performance.now();
   }
-  function fluidPlace(key){
-    var rects=fluidRects(key), pad=12, VW=innerWidth, VH=innerHeight, wide=VW>=900;
-    var sizes = wide ? [330,300,250,200,160,130] : [152,126,104,88,74];
-    var cands=[];
-    var mail=document.querySelector('#contact .mail');
-    if (key==='arrow' && mail){
-      var m=mail.getBoundingClientRect();
-      cands.push(function(sz){ return {x:m.left-12-sz, y:m.top-8-sz, w:sz, h:sz, flip:false}; });
-      cands.push(function(sz){ return {x:m.right+12, y:m.top-8-sz, w:sz, h:sz, flip:true}; });
-      cands.push(function(sz){ return {x:m.left-12-sz, y:m.top+m.height/2-sz, w:sz, h:sz, flip:false}; });
-      cands.push(function(sz){ return {x:m.left-sz-16, y:m.top+m.height/2-sz*0.55, w:sz, h:sz, flip:false}; });
-      cands.push(function(sz){ return {x:m.left+m.width/2-sz/2, y:m.top-sz-26, w:sz, h:sz, flip:false}; });
-    }
-    cands.push(function(sz){ return {x:VW-sz-30, y:VH*0.5-sz/2, w:sz, h:sz}; });
-    cands.push(function(sz){ return {x:30, y:VH*0.5-sz/2, w:sz, h:sz}; });
-    cands.push(function(sz){ return {x:VW-sz-30, y:VH-sz-96, w:sz, h:sz}; });
-    cands.push(function(sz){ return {x:30, y:VH-sz-96, w:sz, h:sz}; });
-    cands.push(function(sz){ return {x:VW-sz-30, y:VH*0.22, w:sz, h:sz}; });
-    cands.push(function(sz){ return {x:30, y:VH*0.22, w:sz, h:sz}; });
-    cands.push(function(sz){ return {x:(VW-sz)/2, y:VH-sz-84, w:sz, h:sz}; });
-    cands.push(function(sz){ return {x:VW-sz-30, y:VH*0.72, w:sz, h:sz}; });
-    cands.push(function(sz){ return {x:30, y:VH*0.72, w:sz, h:sz}; });
-    cands.push(function(sz){ return {x:(VW-sz)/2, y:VH*0.14, w:sz, h:sz}; });
-    var sec=document.querySelector(FLUID[Math.max(0,Math.min(4,fIdx))].sel);
-    if (sec){
-      var sr=sec.getBoundingClientRect();
-      cands.push(function(sz){ return {x:VW-sz-30, y:Math.max(80,sr.top+30), w:sz, h:sz}; });
-      cands.push(function(sz){ return {x:30, y:Math.max(80,sr.top+30), w:sz, h:sz}; });
-      cands.push(function(sz){ return {x:VW-sz-30, y:Math.min(VH-sz-20,sr.bottom-sz-20), w:sz, h:sz}; });
-      cands.push(function(sz){ return {x:30, y:Math.min(VH-sz-20,sr.bottom-sz-20), w:sz, h:sz}; });
-    }
-    for (var c=0;c<cands.length;c++) for (var s2=0;s2<sizes.length;s2++){
-      var b=cands[c](sizes[s2]);
-      if (b.x<10||b.y<72||b.x+b.w>VW-10||b.y+b.h>VH-10) continue;
-      var ov=0;
-      for (var r2=0;r2<rects.length;r2++){ var t=rects[r2];
-        var ix=Math.min(b.x+b.w+16,t.right+pad)-Math.max(b.x-16,t.left-pad);
-        var iy=Math.min(b.y+b.h+16,t.bottom+pad)-Math.max(b.y-16,t.top-pad);
-        if (ix>0&&iy>0){ ov=1; break; }
+  function blockedAt(x,y){
+    if (!grid) return false;
+    var c=(x/gCell)|0, r=(y/gCell)|0;
+    if (c<0||r<0||c>=gCols||r>=gRows) return true;
+    return !!grid[r*gCols+c];
+  }
+  function fAnchorTarget(){
+    for (var i=0;i<14;i++){
+      var x=70+Math.random()*Math.max(40,innerWidth-140), y=100+Math.random()*Math.max(40,innerHeight-220);
+      var rr=Math.min(innerWidth,innerHeight)*(innerWidth<700?0.20:0.16), ok=true;
+      for (var q2=0;q2<8;q2++){
+        var a2=q2*Math.PI/4;
+        if (blockedAt(x+Math.cos(a2)*rr, y+Math.sin(a2)*rr)){ ok=false; break; }
       }
-      if (!ov) return b;
+      if (ok && !blockedAt(x,y)){
+        anchor.tx=x; anchor.ty=y; return; }
     }
-    return null;
+    anchor.tx=innerWidth*0.5; anchor.ty=innerHeight*0.55;
   }
-  var fIdx=-2, fKey=null, fBox=null, fTargets=null, fMode='drift', fSettle=0;
+  function fRingSetup(){
+    var mail=document.querySelector('#contact .mail'); if (!mail) return null;
+    var m=mail.getBoundingClientRect();
+    var r=Math.max(110, Math.min(m.width*0.62, Math.min(innerWidth,innerHeight)*0.44));
+    return {cx:m.left+m.width/2, cy:m.top+m.height/2, r:r};
+  }
   function drawFluid(now,dt){
-    if (!fctx) return;
-    var on = seqDone;
+    if (!fctx||!fDots.length||document.hidden) return;
+    var ringNow=false;
+    var mm=document.querySelector('#contact .mail');
+    if (mm){ var mrect=mm.getBoundingClientRect(); ringNow=(mrect.top<innerHeight*0.78 && mrect.bottom>innerHeight*0.22); }
+    var on = seqDone && (ringNow || (window.pageYOffset||0) > innerHeight*0.35);
     fluidAlpha += ((on?1:0)-fluidAlpha)*Math.min(1,dt*3.2);
-    if (fluidAlpha<0.02){ if (fluid.style.opacity!=='0'){ fluid.style.opacity='0'; fctx.clearRect(0,0,FW,FH);} return; }
+    if (fluidAlpha<0.02){ if (fluid.style.opacity!=='0'){ fluid.style.opacity='0'; fctx.clearRect(0,0,FW,FH); } return; }
     fluid.style.opacity=String(fluidAlpha.toFixed(2));
     if (innerWidth<700 && now-lastFPaint<32) return;
     lastFPaint=now;
     var probe = window.__FLUID_PROBE ? performance.now() : 0;
-    var idx=sectionAt();
-    var mailEl=document.querySelector('#contact .mail');
-    if (mailEl){ var mr1=mailEl.getBoundingClientRect(); if (mr1.top<innerHeight*0.72 && mr1.bottom>innerHeight*0.28) idx=4; }
-    if (idx<0) idx=0;
-    if (idx!==fIdx){
-      fIdx=idx; fKey=FLUID[idx].shape; fBox=fluidPlace(fKey); fTargets=null; fMode='drift';
-      var sx0=fBox?fBox.x+fBox.w/2:innerWidth*0.5, sy0=fBox?fBox.y+fBox.h/2:innerHeight*0.5;
-      for (var z=0;z<N;z++){ fDots[z].x=sx0+(Math.random()-0.5)*40; fDots[z].y=sy0+(Math.random()-0.5)*40; }
+    var idle=now-lastScroll, y=window.pageYOffset||0;
+    if (Math.abs(y-lastGridY)>240 && now-lastGridTs>350) fGrid();
+    var mail=document.querySelector('#contact .mail'), inContact=false;
+    if (mail){ var mr=mail.getBoundingClientRect(); inContact=(mr.top<innerHeight*0.78 && mr.bottom>innerHeight*0.22); }
+    ring = inContact ? fRingSetup() : null;
+    var near=false;
+    if (ring && mouse.on){
+      var nx=Math.max(Math.abs(mouse.x-ring.cx)-ring.rx,0), ny=Math.max(Math.abs(mouse.y-ring.cy)-ring.ry,0);
+      near = (nx*nx+ny*ny) < 8100;      /* cursor near the ring: dots scatter instead of forming it */
     }
-    var idle=now-lastScroll;
-    if (idle>430 && !fTargets){
-      fBox=fluidPlace(fKey);          /* re-measure once the page has stopped, so the box matches where things really are */
-      if (fBox){ fTargets=fluidTargets(fKey,Math.min(fBox.w,fBox.h)); fSettle=now; fMode='settle'; }
-    }
-    if (idle<=430 && fMode!=='drift'){ fMode='drift'; fTargets=null; fBox=fluidPlace(fKey); }
-    fluidArrowSettled=(fKey==='arrow' && fMode==='settle');
-    if (!fBox){ fctx.clearRect(0,0,FW,FH); return; }
-    var step=Math.min(2.4,Math.max(0.2,dt*60));
-    var cx=fBox?fBox.x+fBox.w/2:innerWidth/2, cy=fBox?fBox.y+fBox.h/2:innerHeight*0.5;
-    var rx=fBox?fBox.w*0.46:innerWidth*0.2, ry=fBox?fBox.h*0.46:innerHeight*0.2;
-    var tt=now/1000, base=innerWidth<700?1.2:1.7;
+    var ringMode = !!(ring && idle>380);
+    var settle = ringMode;
+    var step=Math.min(2.2,Math.max(0.25,dt*60)), t=now/1000;
+    if (!anchor.ready){ anchor.x=innerWidth*0.5; anchor.y=innerHeight*0.55; anchor.tx=anchor.x; anchor.ty=anchor.y; anchor.ready=true; fAnchorTarget(); }
+    var dx=anchor.tx-anchor.x, dy=anchor.ty-anchor.y, dl=Math.sqrt(dx*dx+dy*dy)||1;
+    var v=Math.min(dl,(innerWidth<700?26:34)*dt);
+    anchor.x+=dx/dl*v; anchor.y+=dy/dl*v;
+    if (dl<26) fAnchorTarget();
+    var wr=Math.min(innerWidth,innerHeight)*(innerWidth<700?0.20:0.16);
+    var cx=anchor.x, cy=anchor.y, base=innerWidth<700?1.15:1.6;
     fctx.clearRect(0,0,FW,FH);
-    for (var i=0;i<N;i++){
+    for (var i=0;i<fDots.length;i++){
       var d=fDots[i], tx, ty, k;
-      if (fMode==='settle' && fTargets){
-        var q=fTargets[i];
-        tx=cx+(fBox.flip?-q[0]:q[0]); ty=cy+q[1];
-        k=0.055+0.055*(((i*29)%100)/100);
+      if (ringMode){
+        var step2=6.2832/fDots.length;
+        var ra=(i*step2)+t*0.42;
+        tx=ring.cx+Math.cos(ra)*ring.r;
+        ty=ring.cy+Math.sin(ra)*ring.r;
+        if (near){
+          var ux=tx-mouse.x, uy=ty-mouse.y, ul=Math.sqrt(ux*ux+uy*uy)||1;
+          var push=Math.max(0,1-ul/240)*190;
+          tx+=ux/ul*push; ty+=uy/ul*push;
+        }
+        k=near?0.075:0.10;
       } else {
-        var ph=d.seed+tt*d.sp*0.9;
-        tx=cx+Math.cos(ph*1.6+d.ph)*rx*(0.55+0.45*Math.sin(tt*0.7+d.ph));
-        ty=cy+Math.sin(ph*1.15+d.ph*1.4)*ry*(0.55+0.45*Math.cos(tt*0.6+d.seed));
-        k=0.035;
+        var a=d.seed+t*d.sp*0.55;
+        tx=cx+Math.cos(a)*wr*d.rad+Math.cos(t*0.21+d.seed*2)*16;
+        ty=cy+Math.sin(a*0.92)*wr*d.rad*0.72+Math.sin(t*0.17+d.seed*3)*16;
+        if (mouse.on){
+          var mx=tx-mouse.x, my=ty-mouse.y, m2=mx*mx+my*my;
+          if (m2<22500){ var md=Math.sqrt(m2)||1, push=(150-md)*1.7; tx+=mx/md*push; ty+=my/md*push; }
+        }
+        k=0.055;
       }
       d.x+=(tx-d.x)*Math.min(1,k*step); d.y+=(ty-d.y)*Math.min(1,k*step);
-      if (fBox){ var ins=6;
-        if (d.x<fBox.x+ins) d.x=fBox.x+ins; else if (d.x>fBox.x+fBox.w-ins) d.x=fBox.x+fBox.w-ins;
-        if (d.y<fBox.y+ins) d.y=fBox.y+ins; else if (d.y>fBox.y+fBox.h-ins) d.y=fBox.y+fBox.h-ins; }
-      var sz=d.k===0?base*1.75:base*1.15;
-      fctx.globalAlpha=(d.ac?0.66:0.44)*fluidAlpha;
+      var s=d.k===0?base*1.7:base*1.1;
+      fctx.globalAlpha=(d.ac?0.62:0.40)*fluidAlpha;
       fctx.fillStyle=d.ac?ACCENT:INK;
-      if (d.k===0) fctx.fillRect(d.x-sz/2,d.y-sz/2,sz,sz);
-      else { fctx.beginPath(); fctx.arc(d.x,d.y,sz/2,0,6.2832); fctx.fill(); }
+      if (d.k===0) fctx.fillRect(d.x-s/2,d.y-s/2,s,s);
+      else { fctx.beginPath(); fctx.arc(d.x,d.y,s/2,0,6.2832); fctx.fill(); }
     }
     fctx.globalAlpha=1;
-    if (probe) window.__FLUID_PROBE(performance.now()-probe,N);
+    ringOn=ringMode; fluidArrowSettled=ringMode && !near;
+    if (probe) window.__FLUID_PROBE(performance.now()-probe,fDots.length);
   }
-
   var SVGNS='http://www.w3.org/2000/svg';
   function markASVG(){
     var svg=document.createElementNS(SVGNS,'svg');
@@ -902,7 +929,7 @@
   var settled=false, currentStop=-1, petShown=false;
   var STEP_MS=950, STEP_SPAN=0.2, STEP_HOLD=0.055;
   var step=0, animating=false, animFrom=0, animTo=0, animStart=0, lastWheelTs=-1e9, touchArmed=true;
-  var smooth=0, intro=0, ready=false, last=performance.now(), heroText=false;
+  var smooth=0, intro=0, ready=false, last=performance.now(), heroText=false, lastStageY=-1e9, lastStageW=-1;
 
   addEventListener('scroll', function(){
     var y=window.pageYOffset||document.documentElement.scrollTop;
@@ -919,32 +946,60 @@
     hero.classList[on?'add':'remove']('seq-auto');
   }
   var seqDone=false;
-  function finishSeq(){ if (seqDone) return; seqDone=true; setHeroText(false); if (host) host.style.opacity='1'; }
+  function finishSeq(){
+    if (seqDone) return;
+    seqDone=true;
+
+    if (autoTimer){ clearTimeout(autoTimer); autoTimer=null; }
+    setHeroText(false); if (host) host.style.opacity='1';
+    if (hero) hero.classList.add('seq-done');
+    setTimeout(function(){
+      if (!stage) return;
+      stage.style.opacity='0';
+      ctx.clearRect(0,0,W,H);
+      layout();
+      fGrid();
+      anchor.ready=false;
+    }, 420);
+  }
   function stepTarget(i){ return i===0 ? 0 : i*STEP_SPAN + STEP_HOLD; }
+  var AUTO_STEP=1400, autoTimer=null;
+  function scheduleAuto(){
+    if (autoTimer){ clearTimeout(autoTimer); autoTimer=null; }
+    if (seqDone) return;
+    autoTimer=setTimeout(function(){
+      autoTimer=null;
+      if (seqDone) return;
+      advance();
+      if (!seqDone) scheduleAuto();
+    }, AUTO_STEP);
+  }
   function advance(){
-    if (seqDone || animating || step>=4) return;
+    if (seqDone || step>=4) return;
+    if (animating){ smooth=animTo; animating=false; }   /* a skip lands the beat in flight, then takes the next one */
     step++;
     animating=true; animFrom=smooth; animTo=stepTarget(step); animStart=performance.now();
+    scheduleAuto();
   }
   addEventListener('wheel', function(e){
     if (seqDone) return;
     if (e.cancelable) e.preventDefault();
     var t=performance.now(), fresh=(t-lastWheelTs)>110;
     lastWheelTs=t;
-    if (fresh && !animating) advance();
+    if (fresh) advance();
   }, {passive:false});
   addEventListener('touchstart', function(){ if (!seqDone) touchArmed=true; }, {passive:true});
   addEventListener('touchmove', function(e){
     if (seqDone) return;
     if (e.cancelable) e.preventDefault();
-    if (touchArmed && !animating){ touchArmed=false; advance(); }
+    if (touchArmed){ touchArmed=false; advance(); }
   }, {passive:false});
   addEventListener('keydown', function(e){
     if (seqDone) return;
     var k=e.key;
     if (k===' '||k==='Spacebar'||k==='PageDown'||k==='ArrowDown'||k==='End'){
       if (e.cancelable) e.preventDefault();
-      if (!animating) advance();
+      advance();
     }
   });
   function sectionAt(){
@@ -992,12 +1047,18 @@
     var st=stateAt(smooth), e=easeInOut(st.t);
     var logoW=(st.from==='L'&&st.to==='L')?1:(st.from==='L'?1-e:(st.to==='L'?e:0));
 
+    var stageY=window.pageYOffset||0;
+    var stageDirty = !seqDone || animating || smooth<1 || Math.abs(stageY-lastStageY)>0.5 || W!==lastStageW;
+    if (stageDirty){
+      lastStageY=stageY; lastStageW=W;
     ctx.clearRect(0,0,W,H);
+    if (!seqDone){
     var g=ctx.createRadialGradient(W/2,H/2,0,W/2,H/2,Math.max(W,H)*0.62);
     g.addColorStop(0,'rgba(122,27,42,0.26)');
     g.addColorStop(0.55,'rgba(122,27,42,0.09)');
     g.addColorStop(1,'rgba(20,12,14,0)');
     ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
+    }
 
     var animBeat=null, animW=0;
     if (st.from===st.to){ if (st.from!=='L'){ animBeat=st.from; animW=1; } }
@@ -1008,6 +1069,7 @@
     if (ph<0.42){ var qq=ph/0.42; winkAmt=(qq<0.45)?qq/0.45:1-(qq-0.45)/0.55; }
     var waveA=0.17*Math.sin(now/1000*6.3);
 
+    if (!seqDone){
     var r=Math.max(1.7,Math.min(2.6,W/560));
     for (var i2=0;i2<N;i2++){
       var p=P[i2];
@@ -1038,6 +1100,7 @@
     }
     ctx.globalAlpha=1;
 
+    }
     var ma=logoW*ie;
     if (ma>0.01){
       var s=unit*0.86*(0.9+0.1*logoW);
@@ -1058,6 +1121,7 @@
       ctx.globalAlpha=1;
     }
     stage.style.opacity = String(1-Math.max(0,Math.min(1,(smooth-0.92)/0.08)));
+    }
 
     drawFluid(now,dt);
     if (pet){
@@ -1112,6 +1176,7 @@
     setHeroText(true);
     if (window.pageYOffset > 2) finishSeq();
     ready=true;
+    scheduleAuto();
     requestAnimationFrame(draw);
   }
   if (document.fonts && document.fonts.load){
