@@ -759,12 +759,12 @@
       var cy=r.top+r.height/2;
       if (cy>innerHeight-60) continue;
       var score=(cy>innerHeight*0.3)?cy:cy-innerHeight;
-      if (score>bestScore){ bestScore=score; best={x:innerWidth/2, docY:(window.pageYOffset||0)+cy}; }
+      if (score>bestScore){ bestScore=score; best={x:innerWidth/2, docY:(window.pageYOffset||0)+cy, w:r.width}; }
     }
     return best;
   }
-  var WORD_BANK_AR=['أهلاً','يلا','تمام','شكراً','قولّي','بحبها','Senny','Brliin'];
-  var WORD_BANK_EN=['hello','hi','design','Senny','Brliin','say hi'];
+  var WORD_BANK_AR=['أهلاً','أهلاً بيك','أهلاً وسهلاً','نورت','منوّر','تشرفنا','يا هلا','يا مرحب','مرحبتين','يلا بينا','يلا نبدأ','خلينا نبدأ','نتعاون','مع بعض','إيد بإيد','شراكة','تعاون','مشروع','فكرة','نعمل حاجة','قولي رأيك','كلمني','ابعتلي','مستعد','جاهز','تعال','نبدأ','عندك فكرة','يلا','تمام','حاضر','بكل سرور','مرحب','أهلين','Senny','Brliin'];
+  var WORD_BANK_EN=['hello','hi','hey','say hi','welcome','hello there','let\'s collab','collab','work together','let\'s work','let\'s build','let\'s talk','let\'s start','together','partnership','idea','project','say hello','reach out','hit me up','let\'s go','ready','sure thing','let\'s create','open to work','let\'s chat','hey there','nice one','come in','welcome in','hello hello','let\'s team up','got an idea','Senny','Brliin'];
   function wordBank(){ return (document.documentElement.lang==='ar')?WORD_BANK_AR:WORD_BANK_EN; }
   var HIT_WORD='متلمسنيش';
   var SLOT_START = [5000];
@@ -960,6 +960,23 @@
     var r=Math.max(110, Math.min(m.width*0.62, Math.min(innerWidth,innerHeight)*0.44));
     return {cx:m.left+m.width/2, cy:m.top+m.height/2, r:r};
   }
+  var capCache={}, fitCache={};
+  function capFor(word,availW){
+    var key=word+'|'+availW;
+    if (capCache[key]!==undefined) return capCache[key];
+    var big=innerWidth<700?56:148, small=Math.round(big*0.74), r=0;
+    if (wordTargets(word,big,1,1e9).w<=availW) r=big;
+    else if (wordTargets(word,small,1,1e9).w<=availW) r=small;
+    capCache[key]=r; return r;
+  }
+  function bankFit(availW){
+    var bk=wordBank(), key=availW+'|'+document.documentElement.lang;
+    if (fitCache[key]) return fitCache[key];
+    var out=[];
+    for (var i=0;i<bk.length;i++){ var c=capFor(bk[i],availW); if (c) out.push({w:bk[i],capH:c}); }
+    if (!out.length) out.push({w:bk[0],capH:Math.round(56*0.74)});
+    fitCache[key]=out; return out;
+  }
   function startWord(k,now){
     var bk=wordBank(); var s=slots[k], word=s.pending||bk[(slotSeq*7+k*3)%bk.length];
     slotSeq++;
@@ -970,8 +987,13 @@
     for (var i=0;i<fDots.length;i++) if (fDots[i].grp===k) count++;
     if (!count) count=1;
     var home=(innerWidth<700)?visibleHome():null;
+    var availW=innerWidth<700?Math.round(home?(home.w-20):innerWidth*0.62):maxW;
+    if (innerWidth<700){
+      var fit=bankFit(availW), pick=fit[(slotSeq*7+k*3)%fit.length];
+      word=pick.w; capH=pick.capH;
+    }
     if (home){
-      var th=wordTargets(word,capH,count,maxW);
+      var th=wordTargets(word,capH,count,availW);
       s.word=word; s.pts=th.pts; s.ext={w:th.w+12,h:th.h+12};
       s.home={x:home.x,docY:home.docY};
       s.cx=home.x; s.cy=home.docY-(window.pageYOffset||0); s.tx=s.cx; s.ty=s.cy;
